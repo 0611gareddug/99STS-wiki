@@ -1,0 +1,393 @@
+=================== Template:NameColor
+<includeonly>{{#switch:{{{1}}}
+<!-- EVERYTHING -->
+|Dart = [[Dart|<span style="background:linear-gradient(#F10C45, #E0115F); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Dart}}}'''</span>]]
+|Gulp = [[Gulp|<span style="background:linear-gradient(#FFFF00, #AAA9AD); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Gulp}}}'''</span>]] 
+|Tracker = [[Tracker|<span style="background:linear-gradient(#14A3C7, #40E0D0); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Tracker}}}'''</span>]]
+|Emory = [[Emory|<span style="background:linear-gradient(#000, #fff); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Emory}}}'''</span>]]
+|Vernon = [[Vernon|<span style="background:linear-gradient(#800080, #008000, #800080); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Vernon}}}'''</span>]]
+|Shine = [[Shine|<span style="background:linear-gradient(#3B4BE5, #3B4AE5); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Shine}}}'''</span>]]
+|Slam = [[Slam|<span style="background:linear-gradient(#FF593E, #FF593E); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Slam}}}'''</span>]]
+|Quack = [[Quack|<span style="background:linear-gradient(#FFAF5B, #FFAE5B); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Quack}}}'''</span>]]
+|Rocket = [[Rocket|<span style="background:linear-gradient(#8E64F5, #8E64F5); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Rocket}}}'''</span>]]
+|Destruct = [[Destruct|<span style="background:linear-gradient(#A37A56, #A37A56); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Destruct}}}'''</span>]]
+|Remedy = [[Remedy|<span style="background:linear-gradient(#98FB98, #B2F2D8); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Remedy}}}'''</span>]]
+|Tracker = [[Tracker|<span style="background:linear-gradient(#ADD8E6, #87CEFA); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Tracker}}}'''</span>]]
+|Murmur = [[Murmur|<span style="background:linear-gradient(#D3D3D3, #A9A9A9); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Murmur}}}'''</span>]]
+|The Lobby = [[The Lobby|<span style="background:linear-gradient(#808080, #6699CC); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|The Lobby}}}'''</span>]]
+|Nerf = [[Nerf|<span style="background:linear-gradient(#F10C45, #E0115F); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Nerf}}}'''</span>]]
+|Buff = [[Buff|<span style="background:linear-gradient(#98FB98, #B2F2D8); -webkit-background-clip:text !important; -webkit-text-fill-color:transparent;">'''{{{2|Buff}}}'''</span>]]
+}}</includeonly><noinclude>{{Documentation}}</noinclude>
+=================== Vernon
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+{{DISPLAYTITLE:'''<span style="color:#66BF58;">Vernon</span>'''}}
+{{Ok||title1=Vernon|image1=Vernon, the starter killer in 99STS.png|caption-image1=“Trust is given through affection, yet lost in seconds.”}}
+'''<span style="color:#66BF58;">Vernon</span>''' is one of the 3 current [[Killers]] in 99STS and he is said to be a Rushdown / Stealth [[Killers|Killer]].<ref>https://discord.com/channels/1290397640944648223/1455790137056301220/1474908202607968368</ref>
+== Appearance ==
+'''<span style="color:#66BF58;">Vernon</span>''' wears a mauve colored jacket sprayed around with splotches of color from excess spray paint. The hood of the jacket covers the back of his head. From his forearms to his wrists, he has them wrapped in off-white bandages. '''<span style="color:#66BF58;">Vernon</span>''' tucks his head in with a balaclava to conceal his face, whilst the upper half of his face is shadowed, with only one eye visible. '''<span style="color:#66BF58;">Vernon</span>''' dons a bandolier which has his smoke bombs lined up, the belt he wears complimenting it as an addition. The pants he wears are also sprayed with paint, the left rolled up to his ankle with the other one left down.
+
+== Abilities ==
+
+=== <span style="color:#267820;">'''Jab (M1)'''</span> ===
+22 dmg
+
+1.5s
+
+<span style="color:#66BF5B;">'''Vernon'''</span> swings forward with his knife, hitting the first surivor infront of him. Whoever he hits gets a burst of Speed to get away.
+
+=== <span style="color:#267820;">'''Smokebomb'''</span> ===
+<span style="color:#66BF5B;">'''Vernon'''</span> throws a smokebomb onto the ground, turning him invisible for 10 seconds (can be toggled). The map turns foggy for the duration of his invisibility. When he reappears he '''[[Status Effects|marks]]''' every survivor in a small radius for 30 seconds.
+
+=== <span style="color:#267820;">'''Kneecaps'''</span> ===
+<span style="color:#66BF5B;">'''Vernon'''</span> dashes forward with his knife, creating bursts that knockback [[Status Effects|ragdolls]] and damages survivors for 26HP of damage. Multiple survivors can be hit during this.
+
+=== <span style="color:#267820;">'''One-Way Ticket'''</span> ===
+<span style="color:#66BF5B;">'''Vernon'''</span> enters a rage mode where he gains a [[Status Effects|Speed I]] [[Status Effects|Adrenaline I]] and [[Status Effects|Weakness II]] for 4.5 seconds aswell as losing every abilities but Jab. Once a survivor is hit, they are [[Status Effects|marked]] for 30s and extending the effect by 1 second. Letting the effects end will result in self-inflicting [[Status Effects|Slowness II]] for 1.5s. Hitting an already marked survivor with Jab will cause this effect to end without slowness penalties.
+
+=== <span style="color:#267820;">'''Blink'''</span> ===
+<span style="color:#66BF5B;">'''Vernon'''</span> gets highlighted all of the survivors that have been [[Status Effects|marked]] to him, and once he clicks one he rapidly moves to that survivor along with a trail path following him that damages survivors for 10 HP, and an AoE at his destination for 10 HP of damage aswell. 
+
+== Lore ==
+"''Living on streets since he was a kid, '''<span style="color:#66BF58;">Vernon</span>''' grew up in rough environments and tough situations. Not trusting a single soul, he never hardly opened  up to anyone . . until he did. Putting his faith in the Adept amulet,'' '''''<span style="color:#66BF58;">Vernon's</span>''' mindset now sees the world as a place where the strong survive, and the weak perish."''
+
+- Description from the Roster in 99STS' official Discord server.<ref>https://discord.com/channels/1290397640944648223/1455790137056301220/1455790137056301220</ref>
+
+== Trivia ==
+
+* <span style="color:#66BF58;">'''Vernon‘s'''</span> amulet is the Adept Amulet.<ref>https://discord.com/channels/1290397640944648223/1455790137056301220/1474908202607968368</ref>
+* <span style="color:#66BF58;">'''Vernon'''</span> has found aggression and similar things interesting since he was a kid.
+* <span style="color:#66BF58;">'''Vernon'''</span> can do a mean backflip, he’s been practicing it during his childhood.
+* <span style="color:#66BF58;">'''Vernon'''</span> cannot cook, and instead would burn down the house he was cooking in. 
+** Because of this, he is only trusted to cook pre-frozen or microwaveable foods.
+** However, <span style="color:#66BF58;">'''Vernon'''</span> does favors in exchange for '''<span style="color:#eb4034;">Lost Knight</span>''' to cook for him.
+* Out of all the killers, <span style="color:#66BF58;">'''Vernon'''</span> is the most likely to play games. 
+** His favorite game is ''Skate'' (2007). 
+** His favorite console to play on is the XBOX 360.
+
+* <span style="color:#66BF58;">'''Vernon'''</span> does not have a favorite color, instead he enjoys incorporating all kinds of different colors in his works.
+* If the [[Killers|Killers]] fought against eac
+=================== Emory
+{{DISPLAYTITLE:{{NameColor2|Emory|Emory, The Afterthought}}}}
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">{{Background|Emory.png}}{{EmoryNavBox}}{{Killer|Art_name=Emory|Icon/Render=File:Emory.png|hp:=800|stamina:=110|difficulty:=★★★☆☆|speed:=★★☆☆☆|type:=Control|themes:=Chase Theme <br> N/A 
+<br> Hereafter Theme <br> N/A <br> 
+
+Last Man Standing Theme<ref>Called Bygone.</ref> <br> 
+[[File:Bygone - Emory LMS Theme (ft. TheComposerDude) 99 Seconds to Survive (OST).mp3|200px]] <br>
+Special Last Man Standing Theme<ref>Plays when {{NameColor|Emory}} goes up against Murmur.</ref><ref>Scrapped </ref> <br>
+[[File:Scrapped LMS - Emory VS Murmur 99 Seconds To Survive.mp3|200px]]|caption-Icon/Render=“ Stay. “}}
+{{NameColor|Emory}} is one of the killers in 99STS. They are a Robloxian whose main purpose is to 'remember' survivors. Because of the fact the he has trouble easily remembering survivors, he can use Unwind, Reverie, and Lullaby to remember them, additionally, {{NameColor|Emory}} can place down doors that allow him to take shortcuts, though survivors can also utilize these doors.
+
+When a survivor is fully remembered, {{NameColor|Emory}} can take them to the Hereafter when he holds Unwind. When a survivor is in the Herafter, they will need to avoid {{NameColor|Emory}}, as {{NameColor|Emory}} can one-shot them in the Hereafter. Escaping the Hereafter requires the player to either get varying amounts of keys from NPCs highlighted in yellow or outlast the timer that is showcased above when the player enters the Herafter.
+
+== Appearance ==
+Emory has an entirely black torso paired with white arms and legs. A thick black rectangular scribble, outlined in neon white, is positioned over the area where eyes would normally be, obscuring most of his supposed face (Emory's model does not possess any face). Emory's right arm is almost entirely transparent, with its edges traced in the same neon-white color. In contrast, his left arm has been replaced by the neon-white version of the 'TrussPart' (A TrussPart is a climbable building block on Roblox serving as a ladder). Additionally, his in-game model has some small black wires coiled around the edges of his torso. (: 
+
+== Abilities ==
+{{Ability|image=Placeholder.png|name=Unremembered|description=When killing a survivor, it won’t be revealed as to who killed them.}}
+<br>
+{{Ability|image=Placeholder.png|name=Memory|description=Reverie, Lullaby, and Unwind apply an effect called Memory. Memory has four phases. When a survivor reaches max Memory, {{NameColor|Emory}} can hold Unwind to bring them to the Hereafter.}}
+<br>
+{{Ability|image=Placeholder.png|name=Hello|description=Punch a survivor, dealing 20 damage.|key=M1|cd=1.5s|gif=Placeholder.png}}
+<br>
+{{Ability|image=Placeholder.png|name=Reverie|description=Hold to start a windup before preforming a quick charge. When hitting a survivor with your charge, they will be dragged along with you, they will also take 10 initial damage, additionally, they will receive an additional 20 damage if you crash into a wall with them. Hitting a survivor with this ability will give them one stack of Memory. If you stop holding the keybind for this ability, it will stop. Crashing into a wall will cancel this ability. This ability can last for 3.5s max, {{NameColor|Emory}} will receive 1.1s of endlag when the ability ends.|key=E|cd=22s|gif=Placeholder.png}}
+<br>
+{{Ability|image=Placeholder.png|name=Lullaby|description={{NameColor|Emory}} summons a music box before throwing it. When the music box hits a survivor, it will instantly explode, dealing 18 damage and creating a AoE. If the ability is missed, the music box will stay on the ground for a second before exploding, dealing 15 damage and creating a AoE that pulls survivors. Survivors hit by this ability will gain one stack of Memory. The killer can automatically detonate this ability at the cost of it having lower damage (11) and a smaller radius. This ability has a travel range of 90 studs.|key=R|cd=22s|gif=Placeholder.png}}
+<br><tabber>
+|-|Unwind (Variant One)=
+{{Ability|image=Placeholder.png|name=Unwind|description={{NameColor|Emory}} starts to float in the air. While floating, you will listen for anyone who is running, jumping, or using an ability. When a survivor is heard, they will get one stack of Memory and will get revealed for 4s. This ability has a range of 90 studs, additionally, when the ability is used, there will be a 0.65s grace period to get away from {{NameColor|Emory}}. {{NameColor|Emory}} will float in the air for 0.9s. Holding this ability brings survivors to the Hereafter.|key=Q|cd=20s|gif=Placeholder.png}}
+|-|Unwind (Variant Two)=
+{{Ability|image=Placeholder.png|name=Unwind|description={{NameColor|Emory}} brings all survivors with max Memory to the Hereafter. While in the Hereafter, survivors will either have to steal multiple keys from NPCs highlighted in yellow or outlast the timer showcased when the su
+=================== Bloom Eye
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+{{Killer|killername=Bloom Eye|killerimage=Bloomy Modified.png|caption-killerimage=“The obsession for approval.”|row1=Playstyle: Trapper / Zoner|row2=Difficulty: Hard|row3=Speed: Average}}
+'''<span style="color:#a527c2;">Bloom Eye</span>''' is one of the 3 current [[Killers]] in 99STS and she is a Zoner/Trapper [[Killers|Killer]].
+
+
+
+
+== Appearance ==
+'''<span style="color:#a527c2;">Bloom Eye’s</span>''' design consists of floral additions and nature-like elements, as is evident with the blooming, thorny, vines wrapped around her hands, arms, and legs. Similarly, '''<span style="color:#a527c2;">Bloom Eye</span>''' has a full-grown flower positioned on the palm of her right hand. She wears a dark grey blue sunhat with flowers tucked into the corners. The key part of '''<span style="color:#a527c2;">Bloom Eye’s</span>''' design is the position of her Amulet, placed on her right eye with petals akin to the flowers around her sprouting out from it. On her back, she wears a watering can that is wrapped with the same flora.
+
+== Abilities ==
+=== <span style="color:#a527c2;">Strike (M1)</span> ===
+'''1.5'''s
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' punches forward and hits the first survivor infront of her. If the survivor has <span style="color: #e74064;">Floral</span>, they are inflicted with <span style="color:#a527c2;">Blight</span>.
+
+=== Base Moveset ===
+
+=== <span style="color:#a527c2;">Beckoning (Q)</span> ===
+'''25'''s
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' places a Lantern infront of her. Survivors standing in its zone get <span style="color: #e74064;">Floral</span> and are <span style="color:#FA6554;">Highlighted</span> to her through walls. These effects wear off a second after they leave the zone. Her lanterns dim when Illuminate is on cooldown and get brighter as it comes back. 
+
+Maximum of 2 out at a time. Placing another will take down the oldest. Lanterns need space between them and can be broken with damaging abilities. She is Slowed as she is placing them but is Protected.
+
+Lantern stats:
+
+21 stud zone radius
+
+40 stud spacing 
+
+100 hp
+
+=== <span style="color:#a527c2;">Illuminate (E)</span> ===
+'''23'''s
+
+After a short windup, every lantern you have grabs the survivors inside it and pulls the to the middle.
+
+The more survivors you catch, the longer they're held and the longer your speed lasts.
+
+Hitting a held survivor lets them go.
+
+If no lantern catches anyone, your abilities are locked for 1.5s, you're <span style="color: #2d3c93;">slowed</span>, and every lantern loses 25 health.
+
+Hold: 1.5s base, +1s per extra survivor
+
+=== <span style="color:#a527c2;">Sow (R)</span> ===
+'''2.5'''s
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' plants a flower in front of her. Once it's grown, any survivor who gets too close sets it off.
+
+The explosion damages them, giving them <span style="color:#a527c2;">Blight</span> and <span style="color:#986B41;">knocks</span> them down. The farther '''<span style="color:#a527c2;">Bloom eye</span>''' is from the flower, the longer they stay down.
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' can only have a few flowers out, and flowers needs space between each other. Use <span style="color:#a527c2;">Sow</span> next to one of your flowers to pick it back up. When The Hunt Lethality ability is used, minions rise from your flowers.
+
+Flower stats:
+
+Explosion: '''15''' damage, '''6.75''' trigger, '''9''' blast
+
+Flowers: Maximum of '''3''' flowers out, '''55s''' lifetime
+
+=== <span style="color:#a527c2;">Lethality (T)</span> ===
+
+'''60'''s
+
+Fog rolls in, every survivor is <span style="color:#FA6554;">Highlighted</span> for a bit and her kit/moveset swaps to Vine Grapple and Full Blossom.
+
+Minions rise and chase down survivors, exploding when they reach them. '''<span style="color:#a527c2;">Bloom Eye</span>''' gets a significant <span style="color:#FFDE51;">Speed</span> boost,near her lanterns.
+
+Every kill during the hunt makes the cooldown shorter.
+Minions rise from the flowers closest to each survivor first. If you don't have enough. The rest rise from you.
+In LMS, fewer minions rise.
+
+Stats:
+
+Hunt: '''33s''' duration, +6 speed near lanterns
+Minions: '''3''' minions, '''10''' damage
+Per kill: '''-3s''' cooldown
+
+=== 2nd Moveset/Moveset during Lethality/The Hunt ===
+
+=== <span style="color:#a527c2;">Vine Grapple (Q)</span> ===
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' shoots out a Vine that pulls her to whatever it hits.
+
+Hit a survivor and '''<span style="color:#a527c2;">Bloom Eye</span>''' is reeled in for a dropkick that <span style="color:#986B41;">knocks</span> them down.
+Hit a wall and '''<span style="color:#a527c2;">Bloom Eye</span>''' is sent flying to it, dropkicking anyone in the way.
+
+Landing the Vine on a survivor gives it a longer cooldown. 
+
+Vine stats
+
+Vine length: '''250''' range
+
+Damage: '''25''' dama
+=================== The Lobby
+{{Map|art_name=The Lobby|Icon=[[File:Lobby.png|170px]]|themes:=Ambience<ref>Called Sheltered Isolation.</ref><br> [[File:Sheltered Isolation - 99 Seconds to Survive - Official OST.mp3|200px]]}}
+
+{{NameColor|The Lobby}} is a map in 99STS to survive. It is the map where the players naturally spawn when playing the game, or after dying. 
+== Gallery ==
+<gallery>
+Lobby.png
+</gallery>
+=================== Lore
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+Majority of the lore about [[99 Seconds To Survive Wiki|99 Seconds To Survive]] can be found in the [https://docs.google.com/document/d/1MUdLNOxDQpf7C5KexHLndxsd93vPcVQ4nMD3CX7BT10/edit?usp=drivesdk Lore Document], where [[Helpmate]] is the one to write everything regarding what you see here.
+
+== The Collapse ==
+The Collapse is an event that is speculated to be caused by the [[Resolver]]. What the Collapse presumably may be is unknown, as there is a lack of information to fully support any theories of what it might be.
+
+== The Resistance ==
+The Resistance is known to be the name for a group of people known as ‘Troops’. People in the Resistance are against those involved with the Index or the [[Resolver]], attempting to either put an end or protect others from their misconduct. This group has approximately over a thousand or so Troops that range from being taken in as refugees to people who strive to prevent harm from happening.
+
+Currently, the Resistance is located in a Camp and it is known to be the hub for all Troops inside the group to localize meeting points during gatherings. Due to the multipurpose nature of the camp, their resources are all provided in this camp. In exchange, the Troops are required to ensure that the camp is safe and maintained at all times.
+
+What the Resistance aims to cease are those who are connected to the [[Resolver|Resolver]], as the threat they all collectively present is extremely dangerous towards them and the civilians. Since then, they have been stocking up on their weaponry and equipment, alongside aid from [[Shopkeeper|Shopkeeper]] as their ally, who lends [[Charms|Charms]] as well as weapons for their cause.
+
+In-game, the Player is a member of the Resistance and plays as one of the Troops as they are pursued by one of the [[Killers|Threats]] who are a part of the Index. 
+
+== Troops ==
+Troops, who are briefly called by their respective rankings, are members of the Resistance. They are categorized by the ranks they climb up and are called by their numbered association. It is said that it’s an extremely challenging task to climb the ranks in the Resistance, but many Troops have proven that not only is it difficult, but very much possible to achieve.
+
+Per rank, they have their own definitive tasks that make their role as well as unique departments they’re able to work in. What those departments and tasks may be are currently unknown, the main task all Troops of the Resistance must do is to ‘resist Resolver’.
+
+In-game, Troops are each given [[Survivor Tools|Tools]] to use to fight back against [[Killers|Threats]] during chase. They are the survivors of the game, each having unique abilities to their disposal.
+
+=== Ranks ===
+
+* The starting rank for Troops are <span style="color:#9F1BF3;">'''Persecutes'''</span>.
+* As they become more aware, they become <span style="color:#AC40BD;">'''Fugitives'''</span>.
+* Once they’re an amateur, they are considered a <span style="color:#BF77CF;">'''Defiant'''</span>.
+* The mid-point is when they get their hands on the title <span style="color:#F54CD5;">'''Rebel'''</span>.
+* The second highest ranking is <span style="color:#D332A1;">'''Renegade'''</span>.
+* The highest ranking you are able to get as a Troop is <span style="color:#AE2477;">'''Harbinger'''</span>.
+
+<span style="color:#7a7a7a;">(Reference taken from the Discord’s leveling chart)</span>
+
+== Locations ==
+
+=== The Camp ===
+The Camp is a location in-universe that is currently inhabited by the Resistance. It is referred to as ‘camp’ as that is where they set base in, securing all their gear and weaponry in. It is a multi-purpose systemic structure for the Troops to use
+
+Initially, the Camp was [[Shopkeeper|Shopkeeper’s]] area for him to do his work in and for his assistant, [[Helpmate|Helpmate]], to help in, the Resistance and their Troops at the time wanted to make an exchange to occupy the place and in return, be the defense for it.
+
+Those who inhabit the camp are allies of the Resistance, or refugees in search of shelter.
+
+The Camp spans ~100,000 square studs, lining the outside borders with fences. The buildings surrounding the inside of it are where the sleeping quarters and meeting rooms are located, with [[Shopkeeper|Shopkeeper’s]] workshop anchoring everything in the middle of the Camp. Inside of the workshop, [[Shopkeeper|Shopkeeper]] sells Charms and Tools for the Troops to use, where each purchase has the money rack up to fund for the Resistance.
+
+Outside of Camp, it is considered too dangerous to go out and explore the beyond, as the majority of inhabitants rarely exit from base for their own safety. The only exception of this is when they leave for supply runs, which then specific Troops who are picked out are made to prepare and leave to collect more supplies for the Camp. 
+
+=== The Index ===
+The Index is a refuge point for those correlated to the [[Reso
+=================== Resolver
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+[[File:Resolver's appearance..png|thumb|350x350px|Resolver's appearance.]]
+Resolver is an in-game NPC that cannot be interacted with, but has messages that appear throughout the game. He is much more prominent in the [[Lore|lore]] of 99 Seconds To Survive.
+
+== Description ==
+N/A
+
+== Appearance ==
+Resolver wears a modified Dominus Aureus with a symbol on the front-facing top of it that covers his face fully in shadow. The only exception being his mouth, barely visible enough to see. Resolver’s attire mainly consists of torn cloth, the most notable being that he bears a torn and worn, ragged scarf. Complimenting the torn scarf are hexagonal buttons similarly to the Dominus placed on his shoulder and onto his belt, gold ribbons connecting the two. Resolver’s belt, alternatively called a loincloth, falls all the way down to his ankles, where his boots reach. A golden belt-like strap keeps said boots in place.
+
+== Lore ==
+Besides the [[Killers]], Resolver is the biggest antagonist serving in-lore as the one who controls the [[Killers|Threats]] that go out and pick out the [[Lore#Troops|Troops]] one by one. As the mastermind, he primarily works on ensuring they are all in order. His commands are the word the Threats follow by, though what they’re exactly following is unclear. 
+
+Because of the power Resolver wields, the Resistance made against him is purely to prevent danger and to ‘resist him’, seemingly to protect themselves and others from the threat Resolver poses, through any means necessary. This is due to the fact that Civilians can be made Threats via the powers Resolver gives them, through the Amulet or through other means.
+
+He, presumably, also had caused the Collapse which, while an unknown event that had occurred, paints him in much more of a worse light towards other people, as not only the Resistance seemingly dislike him, but even the few residents in Aspenwood that know about the Resolver feel uneasy about him. 
+
+== Trivia ==
+
+* The Resolver cannot cook.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1473923162029686817</ref>
+* Resolver is not powerful, only seemingly made powerful if his control is left to tower over someone.<ref name=":0">https://discord.com/channels/1290397640944648223/1468794618811252990/1470555553859113164</ref><ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1471040689700864073</ref> 
+** He’s currently the most controlling and/or powerful being in-universe, but he does not have free-reign powers that can let him do anything he wants to do.<ref name=":0" />
+* Contrary to the other Killers beliefs, Resolver does not care about them.<ref name=":1">https://discord.com/channels/1290397640944648223/1468794618811252990/1472730706844192892</ref><ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1472960673876021395</ref>
+** Sadly, he wouldn’t give them a cookie if they had a nightmare.<ref name=":1" />
+* Resolver hovers above the ground majority of the time.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1469305246801985610</ref>
+* Resolver has a lot of dragon jerky stored in the Index.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1470054187751706789</ref>
+* Resolver can draw.<ref name=":2">https://discord.com/channels/1290397640944648223/1468794618811252990/1471040689700864073</ref> 
+** Out of the roster, he is considered the ‘best artist’.<ref name=":2" />
+* Resolver is rarely seen consuming food.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1471040278344237089</ref>
+* No, he is not a fan of revolvers.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1471249467230519446</ref>
+* Nobody knows his real name or origins.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1471223346086805748</ref>
+
+== References ==
+=================== Cosmetics
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+99STS has cosmetics, which is.... very cool.
+
+<gallery position="center" captionalign="center" navigation="true">
+File:Placeholder.png|[[Emotes]]
+File:Placeholder.png|Killer Skins
+</gallery>
+=================== Emotes
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+== Action ==
+[[File:Emote-Action.gif|thumb|250x250px|A gif showcasing said emote.]]The Action emote is an emote referencing the 28 second video titled [https://www.youtube.com/watch?v=38iuPAT6JEQ Stock Dancin'], in which stock images are used to make a dance.
+
+== C ==
+
+== D ==
+
+== Lord X ==
+Currently, there is no information regarding this emote; however, it was meant to reference [https://the-unofficial-outcome-memories.fandom.com/wiki/Home Outcome Memories.]
+
+== E ==
+
+== Gangnam ==
+Gangnam is an emote that references the [https://gangnamstyle.fandom.com/wiki/Gangnam_Style_(song) Gangnam Style] Music Video, not much more to say.
+
+== Miss Me ==
+[[File:Emote-MissMe.gif|thumb|250x250px|A gif showcasing said emote.]]Originally from a song called "Miss me?" from a [https://fridaynightfunking.fandom.com/wiki/Friday_Night_Funkin%27:_Psych_Engine Friday Night Funkin'] mod called [https://fridaynightfunking.fandom.com/wiki/17_Bucks#Music 17 Bucks]; where the character singing this song does a dance similar to the emote that will be in 99 Seconds to Survive.
+
+=== Trivia ===
+
+* In the Roblox Game [https://the-unofficial-outcome-memories.fandom.com/wiki/Home Outcome Memories], one of the killers, [https://the-unofficial-outcome-memories.fandom.com/wiki/Kolossos Kolossos], also has a similar emote with the same name.
+
+== QT ==
+QT references the [https://fridaynightfunking.fandom.com/wiki/Friday_Night_Funkin%27:_Psych_Engine Friday Night Funkin'] mod [https://fridaynightfunking.fandom.com/wiki/QT:_Rewired QT: Rewired], where QT does a dance that seems to also reference a dance that [https://mario.fandom.com/wiki/Luigi Luigi] does in [https://mario.fandom.com/wiki/Mario_%26_Luigi:_Superstar_Saga Mario and Luigi: Superstar Saga].
+
+== Duo Emotes ==
+Duo emotes are confirmed, separate page when more is shown.
+=================== Charms
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+Charms are perks for the survivors that are purchaseable and equipable, they have 3 different things about them being, a buff, a de-buff, and a passive.
+
+Currently it is unknown what Charms there will be.
+=================== Shopkeeper
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">[[File:Twilight.png|thumb|350x350px|Twilight, 99STS' shopkeeper.]]Shopkeeper is an in-game interactable NPC where you purchase [[Charms|Charms]] from.
+
+== Description ==
+N/A
+
+== Appearance ==
+Shopkeeper is visibly tired with grey strands of hair, his bangs swooping off to the left side of his face. His face is slightly roughed up, a scar apparent on the right lower end of his cheek. Shopkeeper wears a white button-up shirt, as well as a cuffed long-sleeved light ashy-magenta vest with his muted lavender scarf wrapping around his person. Below that, Shopkeeper wears a blacksmith’s apron that go down to his ankles, paired with black shoes,
+
+== Lore ==
+Shopkeeper, oftentimes called Twilight, is the core component of the Camp, besides the Resistance. He works alongside Helpmate as his assistant, whom he took into the Camp away from the Resolver. He works in his workshop located in the middle of the base, where he spends his time creating Charms for the Troops to use. Some of his income goes into funding the Resistance.  
+
+== Trivia ==
+
+* Shopkeeper’s real name is Twilight, however, he refuses to be called that and prefers to be called ‘Shopkeeper’.
+* Shopkeeper’s necklace is presumably an Amulet that was given to him by the Resolver.
+* Shopkeeper likes marshmallows.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1471040278344237089</ref>
+* Shopkeeper, if he had to pick between sodas, would pick Diet Pepsi.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1474792828864565372</ref>
+* Shopkeeper, is, apparently, very good at chess.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1471040859515519073</ref>
+* Shopkeeper supports the Resistance’s cause for a different reason. What reason that may be is unknown.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1472601222870466746</ref>
+
+== References ==
+=================== Helpmate
+Helpmate is a lore-important character, with no confirmation on if he appears in-game or not.
+
+== Appearance ==
+Helpmate does not have a confirmed physical appearance that has been properly designed (at the time of writing this i swear to god if they release his design after i finish writing this), however it is said that he wears a grey, metal pot on his head and wears black gloves that cover his hand. Most of the time, he can be seen rather anxious or unwell.<ref>https://docs.google.com/document/d/1MUdLNOxDQpf7C5KexHLndxsd93vPcVQ4nMD3CX7BT10?tab=t.pprldxaxoc4s</ref>
+
+== Lore ==
+Helpmate, in the context of helping out the Base, usually sticks around [[Shopkeeper]] and helps out in his workshop. What exactly he helps with in specific is unknown, but from the base knowledge that [[Shopkeeper]] is a blacksmith, he would help out with gathering materials, tools, and equipment for making Charms and Weapons for the Troops.<ref name=":0">https://docs.google.com/document/d/1MUdLNOxDQpf7C5KexHLndxsd93vPcVQ4nMD3CX7BT10?tab=t.cd84lzr4mwbo</ref>
+
+As a side-hobby, Helpmate has a tendency to document things he witnesses in his notes. Be it encounters with Threats, people around him, letters, or locations. Most of the information he finds are classified and kept private to only himself, or those he trusts with holding the information he gathers. Helpmate also uses his notepad as a journal, jotting down his thoughts and speculations about certain topics and people.<ref name=":0" /><ref name=":1">https://docs.google.com/document/d/1MUdLNOxDQpf7C5KexHLndxsd93vPcVQ4nMD3CX7BT10?tab=t.ftbxwlcqhn0q</ref> However, he collects others journal entries as well.<ref name=":1" />
+
+His life before entering the Camp was rather rocky, as he found himself struggling against being pulled in by the [[Resolver]], despite that, he has gotten back up on his feet and taken in by the [[Shopkeeper]] and is still in the process of recovering from the situation he previously was in. 
+
+== Trivia ==
+
+* Helpmate usually carries small snacks around with him.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1471040278344237089</ref>
+* Helpmate, if needing to pick between drinks, would either pick Diet Coke or just some regular water.<ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1474782785603375105</ref><ref>https://discord.com/channels/1290397640944648223/1468794618811252990/1474792828864565372</ref>
+* Helpmate is one of the few characters that know the most about the others.
+
+== References ==
+=================== Apartments
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+'''<span style="color:#d49d4a;">Apartments</span>''' is a [[Maps|Map]] in 99STS, and it is said to have 6 rooms, however there seem to only be 5 built.
+<tabber>
+Room 1=
+[[File:Apartments1.png|500px]]
+
+|-|
+Room 2=
+[[File:Apartments2.png|500px]]
+
+|-|
+Room 3=
+[[File:Apartments3.png|500px]]
+
+|-|
+Room 4=
+[[File:Apartments4.png|500px]]
+
+|-|
+Room 5=
+[[File:Apartments5.png|500px]]
+</tabber> <span style="color:#7a7a7a;">These pictures are not in-game pictures and therefore the lighting and etcetera are not final, credit to waffle (theawesomewaffle) for the pictures.</span>

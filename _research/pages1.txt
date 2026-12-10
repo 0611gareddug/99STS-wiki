@@ -1,0 +1,704 @@
+=================== 99 Seconds To Survive Wiki
+<div style="background:#521122; border:12px double #912141; border-radius:3em; padding:15px; margin-bottom:10px;">[[File:Logo Sized.png|center|thumb|522x522px]]<div style="text-align: center; font-size: x-medium; padding: 1em;">
+Welcome to the fanmade '''{{SITENAME}}'''! This wiki compiles a lot of information about 99STS and puts it here, varying from things like [[Killers]] to [[Cosmetics]]!
+
+== NAVIGATION ==
+<gallery position="center" captionalign="center" navigation="true">
+File:Emory.png|[[Killers]]|link=Killers
+File:Tracker.png|[[Tools]]|link=Tools
+File:Rootbound.png|[[Maps]]|link=Maps
+File:Placeholder.png|[[Cosmetics]]|link=Cosmetics 
+File:Placeholder.png|[[Soundtrack]]|link=Soundtrack
+File:Perdle.gif|[[Lore]]|link=Lore
+</gallery>
+=================== Game mechanics
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+This contains all the special mechanics that 99STS currently has.
+<gallery position="center" captionalign="center" navigation="true">
+File:Placeholder.png|[[Roleswap (LMS)|Role Swap LMS]]
+File:Placeholder.png|[[Maps]]
+</gallery>
+<span style="color:#7a7a7a;">Note that some of these might change over time, we can't know for sure.</span>
+=================== Killers
+<div style="background:#521122; text-align: center; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+Killers are the main antagonists of 99STS. They are killers whose main objective is to kill all survivors before the timer reaches 0, additionally, if they are alive during Roleswap, their main objective turns to escaping the Roleswaped survivor.
+== KILLERS ==
+=== Release ===
+<gallery>
+File:Vernon, the starter killer in 99STS.png|link=Vernon|[[Vernon]]
+File:Emory.png|link=Emory|{{NameColor|Emory}}
+File:Bloomy Modified.png|link=Bloom_eye|[[Bloom Eye]]
+</gallery>
+=== Upcoming ===
+<gallery>
+File:LostKnight.png|[[Lost Knight]]
+File:Harvester.png|[[Harvester]]
+File:Dark Prophet.png|[[Dark Prophet]]
+File:Knell.png|[[Knell]]
+</gallery>
+=================== Survivor Tools
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+<center>
+Tools are a core mechanic of 99STS. They give the user abilities that can be used to defend themselves and their teammates from the Killers. 
+
+These Tools get changed during Roleswap. During Roleswap, the Tools are now given offensive capabilities to kill the Killer.
+== Tools ==
+<gallery>
+File:Dart.png|{{NameColor|Dart}}|link=Dart
+File:Gulp.png|{{NameColor|Gulp}}|link=Gulp
+File:Quack.png|[[Quack]]|link=Quack
+File:Slam.png|[[Slam]]|link=Slam
+File:Rocket.png|[[Rocket]]|link=Rocket
+File:Destruct.png|[[Destruct]]|link=Destruct
+File:Remedy.png|[[Remedy]]|link=Remedy 
+File:Tracker.png||{{NameColor|Tracker}}|link=Tracker
+File:Shine.png|[[Shine]]|link=Shine
+File:Murmur.png|[[Murmur]]|link=Murmur
+</gallery>
+=================== Tools
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+<center>
+Tools are a core mechanic of 99STS. They give the user abilities that can be used to defend themselves and their teammates from the Killers. 
+
+These Tools get changed during Roleswap. During Roleswap, the Tools are now given offensive capabilities to kill the Killer.
+== Tools ==
+<gallery>
+File:Dart.png|{{NameColor|Dart}}|link=Dart
+File:Gulp.png|{{NameColor|Gulp}}|link=Gulp
+File:Quack.png|[[Quack]]|link=Quack
+File:Slam.png|[[Slam]]|link=Slam
+File:Rocket.png|[[Rocket]]|link=Rocket
+File:Destruct.png|[[Destruct]]|link=Destruct
+File:Remedy.png|[[Remedy]]|link=Remedy 
+File:Tracker.png||{{NameColor|Tracker}}|link=Tracker
+File:Shine.png|[[Shine]]|link=Shine
+File:Murmur.png|[[Murmur]]|link=Murmur
+</gallery>
+=================== Status Effects
+Status Effects are important to the game and the Killers you are or facing against. These might affect a player's speed, health or anything else on a player body. Most status effects are only inflicted by specific Killers or Survivors or applied in Private Servers with the Admin Panel Plus.
+
+this page is very empty and need some more information
+
+== Positive Effects ==
+Positive Effects are status effects that buffs the player in some way
+{| class="fandom-table"
+|+Effects
+!Name
+!Discription
+!Displayed?
+!Inflicted by
+|-
+|Speed
+|Give the player a Speed Boost
+|Yes
+|[[Quack]], [[Tracker]], [[Vernon|Score to Settle]], [[Vernon|One-Way Ticket]], [[Bloom Eye|Illuminate]], [[Bloom Eye|Lethality]], [[Emory|Amnesia]]
+|-
+|Invisibility
+|You cannot be seen
+|Yes
+|[[Vernon|Obscure]], [[Emory|Amnesia]]
+|-
+|
+|
+|
+|
+|}
+
+== Negative Effects ==
+Negative Effects are status effects that debuff players in some way
+{| class="fandom-table"
+|+Effects
+!Name
+!Discription
+!Displayed?
+!Inflicted by
+|-
+|Stun
+|You are temporary disabled
+|Yes
+|[[Slam]], [[Rocket]], [[Murmur]], [[Shine]], [[Tracker]]
+|-
+|Ragdoll
+|Drops down to a ragdoll unable to do anything
+|Yes
+|[[Dart]], [[Rocket]], [[Shine]], [[Vernon#Kneecaps|Kneecaps]], [[Vernon#Blink|Blink]], [[Bloom Eye#Sow|Sow]], [[Bloom Eye#Vine_Grapple|Vine Grapple]], [[Bloom Eye#Full_Blossom|Full Blossom]], [[Emory#Reverie|Reverie]]
+|-
+|Marked
+|You are marked to Vernon
+|No
+|[[Vernon#Obscure|Obscure]], [[Vernon#One-Way_Ticket|One-Way Ticket]]
+|-
+|Blight
+|Flowers cover your screen while it applies chip damage. The damage also decreases maxHP
+|Yes
+|[[Bloom Eye#Strike|Strike]], [[Bloom Eye#Sow|Sow]], [[Bloom Eye#Lethality|Lethality]], [[Bloom Eye#Full_Blossom|Full Blossom]]
+|-
+|Weakness
+|You deal less damage
+|Yes
+|[[Vernon#One-Way_Ticket|One-Way Ticket]]
+|-
+|Slowness
+|You are slower
+|Yes
+|[[Rocket]], [[Quack]], [[Gulp]], [[Murmur]], [[Shine]], [[Tracker]], [[Vernon#One-Way_Ticket|One-Way Ticket]], [[Bloom Eye#Illuminate|Illuminate]], [[Emory#Amnesia|Amnesia]]
+|}
+__FORCETOC__
+=================== Timer
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+The timer in 99STS is mostly the same as other games, however, its way shorter than usual, as pointed out in the name, '''99 Seconds To Survive.'''
+
+There doesn't seem to be a limit to how much time you can get.
+
+You gain around 10 seconds for each kill, but its undecided.
+=================== Maps
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+
+== Current Maps ==
+<gallery position="center" captionalign="center" navigation="true" widths="360">
+File:Lobby.png|{{NameColor|The Lobby}}|link=The Lobby
+File:Rootbound.png|[[Rootbound]]|link=Rootbound
+File:Parasite.png|[[Parasitic]]|link=Parasitic
+File:PlaceholderMap.png|[[Placeholder]]|link=Placeholder
+</gallery>
+=================== Remedy
+{{NameColor|Remedy}} is one of the abilities in 99STS. They cost $800 to buy.{{Tool|art_name=Remedy|Icon=[[File:Remedy.png|170px]]|caption-Icon=Heal your teammates in a single-target minigame well reaping the benefits yourself after enough HP is healed.|Class:=Support|type:=Healer|cooldown:=35|hp_difference=N/A|stamina_difference_=N/A}}
+
+== Ability Usage ==
+{{NameColor|Remedy}} has two abilities: Remedy and Inject
+
+'''Remedy''': (35 CD) This will auto-target the lowest HP survivor near you. You can run, and you get to do a minigame that has a line going back and forth, with the goal to click/tap/press the space bar when the line is on the mark. If you miss a hit, you lose 5 HP from the heal, and if you land it, you get 5 HP for the heal. You start at a 0 HP heal. Maxxed out at 25 HP. If you fail too many of them, you get no heal. The healing prompt only stays for 4 seconds, and the heal will auto-target the heal to the survivor your healing whether they are on the other side of a wall or not.
+
+'''Inject''': If you heal a total of 25 HP you unlock one charge of this ability. This is a self-heal that gives 25 HP back. This ability does not have a minigame and has no max charge limit.
+
+== LMS Variant ==
+In LMS, {{NameColor|Remedy}}'s '''Remedy''' ability becomes a self-heal ability. It keeps the minigame too, but it <u>REMOVES INJECT.</u>
+
+== Tasks ==
+Heal 50 HP using '''Remedy'''
+
+== Lore ==
+''TBA''
+
+== Pros & Cons ==
+'''Pros''':
+
+* Good healing tool
+* Can defend themself
+
+'''Cons''':
+
+* Needs skill to do the minigame and hence, is not being useful
+** {{NameColor|Remedy}} can damage themselves if they do bad enough
+* Puts you in a vulnerable position, due to not being able to sprint
+
+== How to Use ==
+
+* Generally use when the killer isn't nearby
+** You can use {{NameColor|Remedy}} when the killer is nearby, but evaluate the risk first since it could save someone or get you damaged
+* Focus on the minigame
+* Know where the killer is before you use it so you wouldn't get ambushed as easily.
+
+== Trivia ==
+{{NameColor|Remedy}}'s [[Roleswap (LMS)|Roleswap]] variant is [[Malpractice]].
+
+== Gallery ==
+[[File:Remedy.png|left|thumb|{{NameColor|Remedy}}'s icon]]
+
+
+
+
+
+
+
+
+
+== Changelogs ==
+TBA
+
+== Dialogue ==
+TBA
+=================== Dart
+{{DISPLAYTITLE:{{NameColor2|Dart}}}}
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">{{Tool|Icon=[[File:Dart.png|170px]]|Class:=Survivalist / Support|type:=Speed-Based|cooldown:=40s|hp_difference=N/A|stamina_difference_=N/A|caption-Icon=Charge up and dash at the killer to fling them. The longer you run, the farther they fly.|art_name=Dart}}
+
+{{NameColor|Dart}} is one of the abilities in 99STS. {{NameColor|Dart}} is one of the four abilities unlocked for free when a player joins the game for the first time.
+
+== Ability Usage ==
+Whenever {{NameColor|Dart}} is used, a brief windup will happen before the player starts to run. While running, you waste 22 stamina per second, additionally, the longer you run, the faster you go. When you hit a Killer while using this ability, the Killer will receive ragdolled for 0.8s and take varying amounts of knockback depending on how long you ran for, additionally, they will receive varying amounts of damage. Running out of stamina or crashing into a wall will instantly end this ability, additionally, when you crash into a wall, you will get ragdolled. During LMS, the cooldown of this ability is reduced, there is also changes to the stamina drain. This ability will deal 1 - 35 damage when running into a Killer. This ability can last for 6s max.
+== Tasks ==
+Hit the killer in 25 studs
+
+{| class="mw-collapsible article-table" cellspacing="0" style="width:100%;"
+!colspan="3"|On Spawn
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+<div style="position:relative; width:650px; margin-top:15px; background:linear-gradient(to right,#080305,transparent); border:1px solid; border-image:linear-gradient(to right,#ff396f,transparent) 1; padding:5px 50px; box-sizing:border-box; font-family:Arial,sans-serif; color:white;"><span style="position:absolute; top:-9px; left:-2px; display:inline-block; transform:rotate(-3deg); color:#ff396f; font-weight:bold; font-size:14px; line-height:1; text-shadow:1px 1px 2px black;">DART</span>C'mon c'mon let's not stand around people!</div>
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+<div style="position:relative; width:650px; margin-top:15px; background:linear-gradient(to right,#080305,transparent); border:1px solid; border-image:linear-gradient(to right,#ff396f,transparent) 1; padding:5px 50px; box-sizing:border-box; font-family:Arial,sans-serif; color:white;"><span style="position:absolute; top:-9px; left:-2px; display:inline-block; transform:rotate(-3deg); color:#ff396f; font-weight:bold; font-size:14px; line-height:1; text-shadow:1px 1px 2px black;">DART</span>Always on the move!</div>
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+<div style="position:relative; width:650px; margin-top:15px; background:linear-gradient(to right,#080305,transparent); border:1px solid; border-image:linear-gradient(to right,#ff396f,transparent) 1; padding:5px 50px; box-sizing:border-box; font-family:Arial,sans-serif; color:white;"><span style="position:absolute; top:-9px; left:-2px; display:inline-block; transform:rotate(-3deg); color:#ff396f; font-weight:bold; font-size:14px; line-height:1; text-shadow:1px 1px 2px black;">DART</span>Let's just get this over with!</div>
+|-
+!colspan="3"|Landing Dart
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+<div style="position:relative; width:650px; margin-top:15px; background:linear-gradient(to right,#080305,transparent); border:1px solid; border-image:linear-gradient(to right,#ff396f,transparent) 1; padding:5px 50px; box-sizing:border-box; font-family:Arial,sans-serif; color:white;"><span style="position:absolute; top:-9px; left:-2px; display:inline-block; transform:rotate(-3deg); color:#ff396f; font-weight:bold; font-size:14px; line-height:1; text-shadow:1px 1px 2px black;">DART</span>MOVE</div>
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+<div style="position:relative; width:650px; margin-top:15px; background:linear-gradient(to right,#080305,transparent); border:1px solid; border-image:linear-gradient(to right,#ff396f,transparent) 1; padding:5px 50px; box-sizing:border-box; font-family:Arial,sans-serif; color:white;"><span style="position:absolute; top:-9px; left:-2px; display:inline-block; transform:rotate(-3deg); color:#ff396f; font-weight:bold; font-size:14px; line-height:1; text-shadow:1px 1px 2px black;">DART</span>Watch it!</div>
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+<div style="position:relative; width:650px; margin-top:15px; background:linear-gradient(to right,#080305,transparent); border:1px solid; border-image:linear-gradient(to right,#ff396f,transparent) 1; padding:5px 50px; box-sizing:border-box; font-family:Arial,sans-serif; color:white;"><span style="position:absolute; top:-9px; left:-2px; display:inline-block; transform:rotate(-3deg); color:#ff396f; font-weight:bold; font-size:14px; line-height:1; text-shadow:1px 1px 2px black;">DART</span>OH YEAAAH!</div>
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+<div style="position:relative; width:650px; margin-top:15px; background:linear-gradient(to right,#080305,transparent); border:1px solid; border-image:linear-gradient(to right,#ff396f,transparent) 1; padding:5px 50px; box-sizing:border-box; font-family:Arial,sans-serif; color:white;"><span style="position:absolute; top:-9px; left:-2px; display:inline-block; transform:rotate(-3deg); color:#ff396f; font-weight:bold; font-size:14px; line-height:1; text-shadow:1px 1px 2px black;">DART</span>Wham!</div>
+|-
+!colspan="3"|Encountering Vermon
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is neede
+=================== Shine
+{{NameColor|Shine}} is one of the abilities in 99STS. She costs $1200 to unlock. 
+
+{{Tool|art_name=Shine|Icon=[[File:Shine.png|170px]]|caption-Icon=A fragile support that puts others before themself. Protect teammates by blocking incoming damage, and after you ascend, become a exceptional teammate.|Class:=Support|type:=Damage Nullification|cooldown:=15 seconds|hp_difference=-30|stamina_difference_=N/A|stats_=70 HP (95 HP in LMS)}}
+
+== Ability Usage ==
+
+
+Upon activation, {{NameColor|Shine}} holds out her lantern to block all incoming damage from yourself and others in a medium-sized range for 5 seconds. This ability  can be ended early. If it ends early before blocking any damage, you will receive slowness 2 and vulnerable 1 for 4 seconds alongside the lantern shattering and being locked for around 20 seconds. If it ends after blocking any attack, you will get the damage blocked as "Ascension points." Furthermore, if you fail to end the ability after blocking damage, you get the slowness 2, vulnerable 1, and the lantern being locked. After getting 70 Ascension points, you unlock the ability '''Ascension.''' 
+
+== Ascension ==
+Ascension (unlocked form filling your Ascension Bar) Removes all of your abilities, including {{NameColor|Shine}}, in exchange for forgetting 4 new moves + 1 bonus move
+
+'''Passive''': After ascending, you have 6.5 seconds to tether to another team member (Soul). If you fail to tether to someone before that 6.5-second mark, you will start taking damage aggressively and fast. Additionally, when you are tethered to someone, they will get a circle around them showing you the max range away from them. When outside of that range, a 3-second timer will start forcing you back to your tethered teammate. When the 3 seconds are over, you will start taking the same damage as if you werent tethered. If you are tethered, you will gain more speed and not lose any stamina while sprinting.
+
+'''Soulbound''': Soulbound is the first ability, which is used to tether to a teammate. Upon activation it will make a long hitbox in front of you tethering you to the closest teammate in that area. This ability can '''NOT''' go through walls and will not work. If you are far away from the teammate, it hits you will stop for around 1 second and then teleport to that teammate. (20 CD 
+
+'''Soulrend''': Upon activation, perform a dash in the direction you are moving. If this collides with the killer, you will grab them in a headlock for 1.5 seconds and stun them. Furthermore, if you are outside of your tethered teammate's range, your timer will not go down. This ability is only unlocked if you are tethered (20 CD)
+
+{{Tool|art_name=Ascend|Icon=[[File:Shine.png|170px]]|caption-Icon=A whole new moveset...|stats_=70 HP|Class:=Support|type:=Single-Target|cooldown:=Soulbound (None)
+Soulrend (20 CD)
+Intercession (30 CD)
+Lauternfall (15 CD)|hp_difference=-30|stamina_difference_=N/A}}
+
+'''Intercession''':  Upon activation, the tethered teammate will get a shield blocking the next incoming damage. This effect lasts around 3 seconds. If the shielded teammate does not get hit, you will get a slowness of 2 for around 4 seconds. On a successful block, this move will be replaced with '''Retribution'''.  Can only be used if you are tethered. (30 CD)
+
+'''Retribution''': Upon activation, perform a fast dash. Any killer hit with this dash will be stunned for around 2 seconds. unlike Soulrend, this does not lock you in place and allows you to move freely after the dash. Can only be used if tethered.
+
+'''Lanternfall''': Upon activation, aim your lantern towards your cursor before throwing it. When the lantern lands, a portal will open to it, teleporting you to the location. Can only be used if you are tethered. (15 CD)
+
+== LMS Version (Bloom Eye vs. Shine) ==
+{{NameColor|Shine}} gets a new version of the origonal ability: Shine. In this LMS, Bloom Eye is invisible, and Shine will have an AOE that reveals the killer. If the killer is in the range for 3 seconds, you will get a sheild that blocks all damage for one hit.
+
+== Tasks ==
+Block 25 damage for teammates
+
+== Audio/Sounds ==
+TBA
+
+== Lore ==
+
+* Has something to do with Bloom Eye (LMS and all)
+
+== Pros & Cons (Shine) ==
+'''Pros''':
+
+* Great support
+* Big range
+* Lasts for 5 seconds
+
+'''Cons''':
+
+* Less HP (70 Total) 
+* Heavy punishment on miss
+* Easy to miss a react block
+
+== Pros & Cons (Ascend) ==
+'''Pros''':
+
+* AMAZING support
+* Gain a stun
+* Gain a teleport
+
+'''Cons''':
+
+* Removes old abilities
+* Single target
+* One defense ability when not tethered
+
+== How to Use ==
+
+* Keep some distance so you can try to avoid punishment if you miss
+* Try to predict/react to an attack
+* Can block an attack for yourself, but it is very punishing if you mess up
+* Always stay with crowds; that makes it harder to miss
+* Don't try to block abilities that are easily dodged (i.e. Blink)
+
+== Trivia ==
+{{NameColor|Shine}} Roleswap variant is [[Roleswap (LMS)|Radiant]].
+
+== Gallery ==
+[[File:Shine.png|left|thumb|{{NameColor|Shine}}'s icon]]
+
+
+
+
+
+== Changelogs ==
+TBA
+
+== Dialogue ==
+TBA
+=================== Destruct
+{{NameColor|Destruct}}
+=================== Gulp
+{{DISPLAYTITLE:{{NameColor2|Gulp}}}}
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+{{Tool|art_name=Gulp|Icon=[[File:Gulp.png|170px]]|caption-Icon=Gulp down a cola and bring both teammates and killers away with you|Class:=Survivalist/Support.|type:=Transport-device|cooldown:=30s|hp_difference=N/A|stamina_difference_=N/A}}
+
+{{NameColor|Gulp}} is one of the abilities in 99STS. {{NameColor|Gulp}} is one of the four abilities unlocked for free when a player joins the game for the first time.
+== Ability Usage ==
+Drink a Bloxy Cola before placing it down, causing it to float in the air and to shine yellow. When this ability is used again, you will automatically teleport the to the Bloxy Cola. This ability has a short range itself that causes other survivors / killers to be teleported with you if they are in the range of this ability when it is used. Taking damage while drinking your Bloxy Cola will immediately cancel this ability.
+== Tasks ==
+Teleport 2 time
+== Lore ==
+TBA
+== Audio/Sound effects ==
+TBA
+== Pros & Cons ==
+=== Pros ===
+
+* Allows players to teleport back to a previously selected location.
+* Can be used to escape dangerous situations or reposition quickly.
+* Teammates can teleport with {{NameColor|Gulp}} if they run into the Bloxy Cola that appears.
+
+=== Cons ===
+
+* {{NameColor|Gulp}} can still be attacked by the killer while drinking, leaving them vulnerable to attacks.
+* The killer can teleport to {{NameColor|Gulp}} if they run into the Bloxy Cola that appears after teleportation, which may place a target on {{NameColor|Gulp}}'s head unintentionally.
+
+== How to Use ==
+
+* Use it once to place a portal, then use it again and turn it on. (0.5 - 2.5 seconds depending on distance away from the portal) 
+* Can be used to teleport survivors away safely or teleport the killer away for their chase
+
+== Trivia ==
+
+* {{NameColor|Gulp|Gulp’s}} Roleswap variant is [[Roleswap (LMS)|Refill]].
+
+== Gallery ==
+TBA
+== Changelogs ==
+TBA
+== Dialouge ==
+TBA
+=================== Slam
+
+
+{{Tool|art_name=Slam|Icon=[[File:Slam.png|170px]]|caption-Icon=Swing your stop sign down and stun the killer for a short time.|stats_=Stun time: 2.5
+Wind-up: (WIP)|Class:=Sentinel|type:=Close-Range|cooldown:=35 seconds|hp_difference=N/A|stamina_difference_=N/A}}
+{{NameColor|Slam}} is one of the abilities in 99STS. {{NameColor|Slam}} is one of the four abilities unlocked for free when a player joins the game for the first time.
+== Ability Usage ==
+After a short wind-up swing down and do a 2.5-second [[Status Effects#Negative_Effects|stun]] on the killer. During the wind-up, a loud sound effect plays announcing the attack. The hitbox is quite long and pretty thick. You can also move when using this ability, but you can run, and your speed is slowed down alot. Landing this ability will self-apply Adrenaline for a few seconds.
+
+== Tasks ==
+Stun the killer 2 times
+
+== Pros & Cons ==
+'''Pros:'''
+
+* Good duration on the stun
+* Long range (MASSIVE)
+* Short wind-up
+
+'''Cons:'''
+
+* No damage reduction on swing (so you will take normal damage if you swing)
+* High endlag if missed
+
+== Trivia ==
+{{NameColor|Slam}} becomes [[Annihilate]] when [[Roleswap (LMS)|Roleswap]] is triggered.
+
+== Gallery ==
+TBA
+
+== Changelogs ==
+TBA
+
+== Dialog ==
+
+===== Starting the game =====
+"Expecting the worst."
+
+"Alright, stay in line everyone."
+
+===== Going against [[Vernon]] =====
+
+===== Going against [[Emory]] =====
+"Stay behind me. Don't let him get ahold of you"
+
+===== Going against [[Bloom Eye]] =====
+"Mind the flowers"
+
+===== Stunning the killer =====
+"That definitely hurt."
+
+"Try something else, will ya."
+
+===== Near [[Remedy]] =====
+<span style="color:#FF3D03;">"Get behind me."</span>   <span style="color:#03FF74;">"Thanks!"</span>
+=================== Rocket
+
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+{{Tool|art_name=Rocket|Icon=[[File:rocket.png|170px]]|caption-Icon=Stun, launch, and obliterate the killer in the sky with an ability that changes with each charge in the explosive rocket launcher|stats_=WIP|Class:=Sentinel|type:=Stun/Movement Based|cooldown:=Rocket: 40
+Reload: 30|hp_difference=N/A|stamina_difference_=N/A}}
+{{NameColor|Rocket}} is one of the abilities in 99STS. You can get it by spending $400 in the shop.
+== Ability Usage ==
+There are two abilities in {{NameColor|Rocket}}s' kit: Rocket and Reload. Each time you reload, you get a different variant of the ability.
+
+* No charge - The ability gets locked out
+* One charge ('''Rocket''') - This is the projectile mode. You use the ability and launch the rocket out at where you aim and knock you backwards slightly, stunning the killer for 3 seconds upon a successful hit.
+* Two charges ('''Launch''') - Your character is forced to aim at the ground and, when firing, will launch you up and backwards. It can also stun the killer, but it is a small AOE around you. On landing from the launch, you will be ragdolled for 3 seconds.
+* Three charges ('''Trickshot''') - Like '''Launch''' you shoot yourself up and backwards, but when in the air you will hover for 2 seconds so you can aim an AOE blast at the ground to shoot and stun the killer for 3.5 seconds. there is no ragdoll with this one.
+
+'''Reload''' slows you down for 2 seconds, but you can still walk/run around
+
+== Tasks ==
+Shoot killer 2 times
+
+== Lore ==
+''Unknown''
+
+== Audio/Sound effects ==
+Classic rocket explosion sound when it hits a wall/the target. No wind-up SFX
+
+== Pros & Cons ==
+=== Pros ===
+
+* Ranged stun (1 charge)
+* Good movement (2+3 charge)
+* Easy to hit (3 charge and 1 charge in some ways)
+* Versatile
+* Even if you miss, you get distance (knockback from the shot)
+=== Cons ===
+
+* 2-second reload time per charge
+* Long wind-up (compared to other abilities)
+
+== How to Use ==
+
+* Keep your distance on the 1st charge
+* Use your '''Launch''' to get to places that you can walk to easily
+* Defend your team so you won't have to worry about not having a shot ('''Reload''')
+
+== Trivia ==
+{{NameColor|Rocket|Rocket’s}} Roleswap variant is [[Rainmaker]].
+
+== Gallery ==
+<gallery>
+File:Rocket.png|{{NameColor|Rocket|Rocket’s}} icon
+</gallery>
+== Changelogs ==
+TBA
+
+== Dialogue ==
+TBA (Hey MrJTD1234! Can you help with this one and do whatever magic you did with the Dart one, please? And for that matter, all the other ones? Thanks!)
+=================== Tracker
+{{DISPLAYTITLE:{{NameColor2|Tracker}}}}<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">{{Tool|art_name=Tracker|Icon=[[File:Tracker.png|170px]]|Class:=Support / Survivalist|type:=Trapper|cooldown:=0.5s|hp_difference=N/A|stamina_difference_=N/A}}
+
+{{NameColor|Tracker}} is one of the many abilities in 99STS. They cost 1200 points.
+== Ability Usage ==
+- '''Switch''': Change the mode of your traps. 
+
+- '''Tag''': 
+
+—- '''Cooldown: 25s'''
+
+Throw a quick punch, dealing damage and giving Killers slowness whilst also 'tagging' them. Killers who are tagged will set off {{NameColor|Tracker|Tracker’s}} traps. You gain damage reduction when you use this ability. This slows you when used. The tag lasts for 35s, and will have its duration reduced with each and every {{NameColor|Tracker}} that is currently alive.
+
+- '''Mine:''' 
+
+—- '''Cooldown: 30s '''
+
+Put a mine on the floor that gives tagged Killers slowness for 2.5s when they step on it, additionally, it will highlight them and give a static like effect on their screen. If you use Tether to pull a Killer into your mine, they will be stunned and will be highlighted for longer.
+
+- '''Tether:'''
+
+—- '''Cooldown: 30s'''
+
+Place a trap on the wall that will pull Killers it can see. The tether has a range of 30 studs. If a tethered Killer walks into Mine, they will be stunned and highlighted for longer.
+
+- '''Rewind'''
+
+—- '''Cooldown: TBA'''
+
+Tag a Killer and save your previous position when you tagged them. When you use this ability again, you will head back to your previous location that was saved. This ability will last for a few seconds before the saved spot is lost. This ability is only usable during LMS.
+
+Universally, your tag will glow red, additionally, placing your traps slows you down, and getting hit while placing your traps will make you drop your trap and set the ability on cooldown. Your traps can be destroyed in one hit. During LMS, you have even more damage resistance when using Tag, the slowness on Tag will also be removed, additionally, you place your traps faster and receive less slowness when placing them. You also get access to your Rewind ability.
+== Tasks ==
+* Bug the Killer using {{NameColor|Tracker}}. 
+== Lore ==
+{{NameColor|Tracker}} has lore with Vernon; they can also rewind time. Not much is known about them, though.
+== Audio / Sound Effects ==
+TBA
+== Pros & Cons ==
+=== Pros ===
+* Can stun the Killer. 
+* Can debuff the Killer. 
+* Can reveal the Killer.
+=== Cons ===
+* Tag has reduced duration if there are multiple {{NameColor|Tracker|Trackers}}. 
+* You get slowed when placing your traps. 
+* Your traps can be destroyed. 
+* Taking damage while placing your traps will instantly cancel the ability.
+== How to Use ==
+* Support your teammates from afar. 
+* Place your Mine in a chokespot. 
+* Place your Tether close to your Mine to stun the killer. 
+== Trivia ==
+* {{NameColor|Tracker}} has a LMS with Vernon. 
+* {{NameColor|Tracker}} can rewind time.
+* {{NameColor|Tracker}} is the only survivor that has a toggle ablility that changes the other ability in its' kit.
+== Gallery ==
+<gallery>
+File:Tracker.png|{{NameColor|Tracker|Tracker’s}} icon.
+File:TrackerTag.mp4|A player using Tag.
+</gallery>
+
+== Changelogs ==
+TBA
+== Dialogue == 
+TBA
+=================== Murmur
+{{DISPLAYTITLE:{{NameColor2|Murmur}}}}
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+{{Tool|art_name=Murmur|Icon=[[File:Murmur.png|170px]]|caption-Icon=Block incoming M1s and benefit from it! Silence the killer and give yourself Adrenaline to escape the killer easily if landed. Hit it 3 times to stun the killer|Class:=Survivalist|type:=Damage Nullification|cooldown:=50 seconds|hp_difference=N/A|stamina_difference_=N/A}}
+{{NameColor|Murmur}} is one of the abilities in 99sts. They cost $(TBA) to buy.
+== Ability Usage ==
+Prepare to block an attack, slowing yourself down and preventing sprinting for the full duration of the parry stance. If the ability is landed, the damage the attacker would have dealt would be negated, additionally, they receive Silenced for 2s and will not be able to sprint for a second, their screen will also have a blur effect. You self-apply Haste and Adrenaline when this ability is landed. {{NameColor|Murmur}} has a counter above its icon, if this counter reaches three, the next successful parry will stun the killer and you will be given HP. Missing this ability will disable your sprinting for 1s. 
+== Tasks ==
+* Parry the Killer using {{NameColor|Murmur}}.
+== Lore ==
+haha evil lore with {{NameColor|Emory}} go brrr.
+== Audio / Sound Effects ==
+TBA
+== Pros & Cons ==
+=== Pros ===
+* Debuffs the Killer.
+* Blinds the Killer.
+* Can stun. 
+* Cab heal.
+* Self-applies Haste and Adrenaline.
+=== Cons ===
+* Slows you down.
+* Can’t sprint for 1s after missing.
+== How to Use ==
+* Use this ability to block attacks. 
+* Use this ability to block attacks with long windups.
+== Trivia ==
+*{{NameColor|Murmur}} would have had a special LMS with {{NameColor|Emory}}.
+* {{NameColor|Murmur|Murmur’s}} Roleswap variant is [[Whisper]].
+== Gallery ==
+<gallery>
+Murmur.png|{{NameColor|Murmur|Murmur’s}} icon.
+File:MurmurBlock.mp4|A player missing {{NameColor|Murmur|Murmur’s}} block.
+</gallery>
+
+== Changelogs ==
+TBA
+== Dialogue ==
+TBA
+=================== Quack
+{{NameColor|Quack}} is one of the abilities in 99STS. {{NameColor|Quack}} is one of the four abilities unlocked for free when a player joins the game for the first time.
+
+{{Tool|art_name=Quack|Icon=Quack.png|Class:=Support|type:=Range-Based|caption-Icon=A duck that slows killers down, and fully charged up, can stun and give speed to teammates.|stats_=Range: Seemingly infinite|cooldown:=TBA|hp_difference=N/A|stamina_difference_=N/A}}
+
+== '''Ability Usage''' ==
+{{NameColor|Quack}} lets you throw a duck at the killer, giving slowness 1 for 2 seconds. If you miss, you will need to pick up your duck before throwing again. If you hit the killer 4 times (+30% to Duck Swarm Bar per hit) you unlock the ability Swarm.
+
+Swarm works similarly to {{NameColor|Quack}} in the basics of aiming, but it has a different effect. It stuns the killer for 3* seconds and summons 7 ducks that go to you and your teammates to give speed 1 for (number of ducks hitting you) seconds.
+
+== Tasks ==
+'''3 hit/slam the killer''' 
+
+== Pros & Cons ==
+'''Pros:'''
+
+* Good ranged support move that helps the team. 
+* In LMS you get all the speed time from the Swarm attack (8 seconds) 
+* Easy to hit. 
+* Can stun.
+
+'''Cons:'''
+
+* Has endlag when pulling the duck out and after the throw
+* Not a good defense move unless you have maxed out Swarm Bar<br />
+''*(WIP on the number; if you find the correct stun time, PLEASE add it here; it's easy to edit it)''
+
+== How To Use ==
+Keep some distance so you can safely land the ability while staying within easy range. Try to max out your bar so you can do stuns to the killer. 
+
+== Trivia ==
+
+* {{NameColor|Quack}} has a [[Roleswap (LMS)|Roleswap]] variant called [[Quackagedon]]
+
+== Gallery ==
+WIP
+
+== Dialoge ==
+WIP
+=================== Roleswap (LMS)
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+99STS has a special mechanic, in which, if the timer hits 0 with only 1 Survivor left, the [[Killers|Killer]] and the Last Survivor swap roles.
+
+== Roleswap Activation ==
+Once Roleswap activates, the screen of both the [[Killers|Killer]] and Survivor will zoom in (covering the timer and abilities) as text boxes will appear on the bottom of the screen over the course of 4.5 seconds, said by [[Resolver]] (Note that both the Survivor and [[Killers|Killer]] can still move and run while these text boxes are appearing, but likely cant use moves.)
+
+The Text Boxes are as follows:<div style="position:relative; width:380px; margin-top:20px; background:linear-gradient(to right,#080305,transparent); border:1px solid; border-image:linear-gradient(to right,#a34452,transparent) 1; padding:5px 50px; box-sizing:border-box; font-family:Arial,sans-serif; color:white;"><span style="position:absolute; top:-9px; left:-2px; display:inline-block; transform:rotate(-3deg); color:#d43d3d; font-weight:bold; font-size:14px; line-height:1; text-shadow:1px 1px 2px black;">RESOLVER</span>...</div><div style="position:relative; width:380px; margin-top:20px; background:linear-gradient(to right,#080305,transparent); border:1px solid; border-image:linear-gradient(to right,#a34452,transparent) 1; padding:5px 50px; box-sizing:border-box; font-family:Arial,sans-serif; color:red;"><span style="position:absolute; top:-9px; left:-2px; display:inline-block; transform:rotate(-3deg); color:#d43d3d; font-weight:bold; font-size:14px; line-height:1; text-shadow:1px 1px 2px black;">RESOLVER</span>PATHETIC</div>
+
+Once the third textbox appears, the [[Maps|map]] will become dark and red and the skybox becomes night. Many Rift's will spawn around the map in 2 waves of 2 beacons once the killer collects the beacons. The screen unzooms soon after. For both sides, a permenent "x/4 Rifts" text thingy is on the top of the screen (x being how many beacons the killer has picked up.). For the Survivor...
+
+== Survivor Changes ==
+[[File:Roleswapped Survivor.png|left|thumb|428x428px]][[File:Roleswap.png|thumb|200x200px|The Swapped survivor walking through killer doors]]Upon Roleswap actually activating, the Survivor will be chained up with red chains for a few seconds (but they soon break out) and given power through an unknown source from the circle ritual thingy, turning their body completely dark with a red outline, and a red eye on the torso/middle of the screen (seen in the second most recent [https://www.youtube.com/shorts/9oLJpcJYeYE short] as of writing this, HOWEVER, it could just be a special LMS thing.) and on the floor, there is the said circle ritual thingy (idk what the name of it is) that follows the survivor where ever they go. The Survivor gains a faster runspeed then the [[Killers|killer]] (31.5) and is now able to go through killer walls. When they break out of the chains, there is text saying "HUNT." .  The survivor is likely invincible in this state. The survivor now constantly has the killer highlighted to them. The survivor's primary objective is now to kill the [[Killers|killer]]. Killing the [[Killers|killer]] makes the survivors win. When the exit is opened by the killer, they get text saying "EXIT OPEN. CUT THEM OFF." and get a 15 second timer on the exit, likely same as the killer. They also get text on the bottom of the screen saying "EXECUTE." The survivor gets a corrupted version of the [[Survivor Tools|abilities]] they had beforehand. I will just list out the ones we somewhat know
+
+[[File:Roleswap Kill Animation.png|thumb|Image of the animation in question]]
+=== Kill ===
+[[File:Kill.png|left|141x141px]]When the swapped survivor uses this [[Survivor Tools|ability]], they will lunge forward, trying to grab the killer. They do not receive any endlag if missed/hit. This has a 1.4 second cooldown. This deals 150 damage if landed and gives the [[Killers|killer]] a speed boost, much like survivors do when the [[Killers|killer]] hits them. If the killer dies to this ability, the survivor will grab them with one hand (somehow, despite lunging with both hands???) and slam them down on the ground twice.
+
+
+[[File:Techhatred.png|thumb|155x155px|The aimming line]]
+
+=== [[Annihilate]] (from [[Slam]]) ===
+[[File:Annihilate.png|left]]Upon using this [[Survivor Tools|ability]], the swapped survivor will wield the stop sign they have and wind up for a bit, playing a sound effect and a red line is traced forward where your facing. When the windup is finished, the swapped survivor will jump forward the direction their facing, lifting the stop sign up. They can seemingly no longer change direction after jumping. Once they hit the ground, they will slam down, dealing 150 damage to the killer if hit and ragdolling them a bit. This ALSO has no endlag if missed or hit. This has a 22 second Cooldown.
+
+=== [[Demolish]] (from [[Destruct]]) ===
+[[File:Demolish (Roleswap).png|left|94x94px]]
+
+
+When using this ability, the swapped survivor will be forced to a standstill for a bit before digging their trowel into the ground, which releases large bursts of energy (?) from the ground forward where the swapped survivor was facing. The exact distance is hard to tell, and this deals 150 damage. This has a 40-second cooldown.
+
+=== Whisper (from [[Murmur]].) ===
+[[File:"Whisper" my ahh yo.png|left]]
+
+
+
+Upon using this, the swapped survivor will stand still before roaring at the killer. This sends what's pretty much a moving white hitbox that acts like a projectile to the killer. If this hits the killer, this does 150 damage, ragdolls them and makes a little crater where the killer lands. This has a 30-second cooldown.
+
+
+=== [[Rainmaker]] (from [[Rocket]].) ===
+[[File:Settle on a move name mf.png|left]][[File:JAYYOUGOTTAMOVEEEEEEEE.png|thumb|283x283px]]When using this, the swapped survivor will fire 5 shots from the rocket launcher into the air, 
