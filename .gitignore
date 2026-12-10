@@ -1,0 +1,9 @@
+# 원본 코드는 공개 저장소에 올리지 않음(난독화 보호) — 원본은 별도 보관
+src/
+build.mjs
+*.zip
+# 빌드 결과·재생성 가능한 파일
+node_modules/
+dist/
+docs/
+media/

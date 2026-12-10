@@ -1,0 +1,3 @@
+{{RoleSwapAbility|AbilityName=Annihilate|AbilityIcon=Annihilate.png|caption-AbilityIcon=Annihilate Icon|from=[[Slam|Slam Ability]]|class=Damage|type=Lunge|damage=150|windup=0.5s|cooldown=22s}}
+== Discription ==
+Upon using this ability, the swapped survivor will wield the stop sign they have and wind up for a bit, playing a sound effect and a red line is traced forward where your facing. When the windup is finished, the swapped survivor will jump forward the direction their facing, lifting the stop sign up. They can seemingly no longer change direction after jumping. Once they hit the ground, they will slam down, dealing 150 damage to the killer if hit and ragdolling them a bit. This has no endlag regardless if it hit or missed. This has a 22 second Cooldown.

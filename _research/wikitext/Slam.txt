@@ -1,0 +1,54 @@
+
+
+{{Tool|art_name=Slam|Icon=[[File:Slam.png|170px]]|caption-Icon=Swing your stop sign down and stun the killer for a short time.|stats_=Stun time: 2.5
+Wind-up: (WIP)|Class:=Sentinel|type:=Close-Range|cooldown:=35 seconds|hp_difference=N/A|stamina_difference_=N/A}}
+{{NameColor|Slam}} is one of the abilities in 99STS. {{NameColor|Slam}} is one of the four abilities unlocked for free when a player joins the game for the first time.
+== Ability Usage ==
+After a short wind-up swing down and do a 2.5-second [[Status Effects#Negative_Effects|stun]] on the killer. During the wind-up, a loud sound effect plays announcing the attack. The hitbox is quite long and pretty thick. You can also move when using this ability, but you can run, and your speed is slowed down alot. Landing this ability will self-apply Adrenaline for a few seconds.
+
+== Tasks ==
+Stun the killer 2 times
+
+== Pros & Cons ==
+'''Pros:'''
+
+* Good duration on the stun
+* Long range (MASSIVE)
+* Short wind-up
+
+'''Cons:'''
+
+* No damage reduction on swing (so you will take normal damage if you swing)
+* High endlag if missed
+
+== Trivia ==
+{{NameColor|Slam}} becomes [[Annihilate]] when [[Roleswap (LMS)|Roleswap]] is triggered.
+
+== Gallery ==
+TBA
+
+== Changelogs ==
+TBA
+
+== Dialog ==
+
+===== Starting the game =====
+"Expecting the worst."
+
+"Alright, stay in line everyone."
+
+===== Going against [[Vernon]] =====
+
+===== Going against [[Emory]] =====
+"Stay behind me. Don't let him get ahold of you"
+
+===== Going against [[Bloom Eye]] =====
+"Mind the flowers"
+
+===== Stunning the killer =====
+"That definitely hurt."
+
+"Try something else, will ya."
+
+===== Near [[Remedy]] =====
+<span style="color:#FF3D03;">"Get behind me."</span>   <span style="color:#03FF74;">"Thanks!"</span>

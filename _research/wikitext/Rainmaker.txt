@@ -1,0 +1,6 @@
+== Description ==
+{{RoleSwapAbility|AbilityName=Rainmaker|AbilityIcon=Settle on a move name mf.png|caption-AbilityIcon=Rainmaker Icon|from=[[Rocket]]|class=Damage|type=Aerial|damage=50/rockets, 5 rockets|windup=1s|cooldown=30s}}
+
+it is the roleswapped version of [[Rocket]]
+
+When using this, the swapped survivor will fire 5 shots from the rocket launcher into the air. Each does 50 damage, for a total of 250 damage.the first rocket applies [[Status_Effects#NegativeEffects|ragdoll]], has a 30-second cooldown and auto-aim.

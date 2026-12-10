@@ -1,0 +1,38 @@
+{{NameColor|Quack}} is one of the abilities in 99STS. {{NameColor|Quack}} is one of the four abilities unlocked for free when a player joins the game for the first time.
+
+{{Tool|art_name=Quack|Icon=Quack.png|Class:=Support|type:=Range-Based|caption-Icon=A duck that slows killers down, and fully charged up, can stun and give speed to teammates.|stats_=Range: Seemingly infinite|cooldown:=TBA|hp_difference=N/A|stamina_difference_=N/A}}
+
+== '''Ability Usage''' ==
+{{NameColor|Quack}} lets you throw a duck at the killer, giving slowness 1 for 2 seconds. If you miss, you will need to pick up your duck before throwing again. If you hit the killer 4 times (+30% to Duck Swarm Bar per hit) you unlock the ability Swarm.
+
+Swarm works similarly to {{NameColor|Quack}} in the basics of aiming, but it has a different effect. It stuns the killer for 3* seconds and summons 7 ducks that go to you and your teammates to give speed 1 for (number of ducks hitting you) seconds.
+
+== Tasks ==
+'''3 hit/slam the killer''' 
+
+== Pros & Cons ==
+'''Pros:'''
+
+* Good ranged support move that helps the team. 
+* In LMS you get all the speed time from the Swarm attack (8 seconds) 
+* Easy to hit. 
+* Can stun.
+
+'''Cons:'''
+
+* Has endlag when pulling the duck out and after the throw
+* Not a good defense move unless you have maxed out Swarm Bar<br />
+''*(WIP on the number; if you find the correct stun time, PLEASE add it here; it's easy to edit it)''
+
+== How To Use ==
+Keep some distance so you can safely land the ability while staying within easy range. Try to max out your bar so you can do stuns to the killer. 
+
+== Trivia ==
+
+* {{NameColor|Quack}} has a [[Roleswap (LMS)|Roleswap]] variant called [[Quackagedon]]
+
+== Gallery ==
+WIP
+
+== Dialoge ==
+WIP

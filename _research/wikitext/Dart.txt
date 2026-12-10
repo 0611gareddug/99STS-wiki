@@ -1,0 +1,203 @@
+{{DISPLAYTITLE:{{NameColor2|Dart}}}}
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">{{Tool|Icon=[[File:Dart.png|170px]]|Class:=Survivalist / Support|type:=Speed-Based|cooldown:=40s|hp_difference=N/A|stamina_difference_=N/A|caption-Icon=Charge up and dash at the killer to fling them. The longer you run, the farther they fly.|art_name=Dart}}
+
+{{NameColor|Dart}} is one of the abilities in 99STS. {{NameColor|Dart}} is one of the four abilities unlocked for free when a player joins the game for the first time.
+
+== Ability Usage ==
+Whenever {{NameColor|Dart}} is used, a brief windup will happen before the player starts to run. While running, you waste 22 stamina per second, additionally, the longer you run, the faster you go. When you hit a Killer while using this ability, the Killer will receive ragdolled for 0.8s and take varying amounts of knockback depending on how long you ran for, additionally, they will receive varying amounts of damage. Running out of stamina or crashing into a wall will instantly end this ability, additionally, when you crash into a wall, you will get ragdolled. During LMS, the cooldown of this ability is reduced, there is also changes to the stamina drain. This ability will deal 1 - 35 damage when running into a Killer. This ability can last for 6s max.
+== Tasks ==
+Hit the killer in 25 studs
+
+{| class="mw-collapsible article-table" cellspacing="0" style="width:100%;"
+!colspan="3"|On Spawn
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+[대사] DARTC'mon c'mon let's not stand around people!
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+[대사] DARTAlways on the move!
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+[대사] DARTLet's just get this over with!
+|-
+!colspan="3"|Landing Dart
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+[대사] DARTMOVE
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+[대사] DARTWatch it!
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+[대사] DARTOH YEAAAH!
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+[대사] DARTWham!
+|-
+!colspan="3"|Encountering Vermon
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+1
+[대사] DARTOh, knife kid.
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+2
+[대사] DARTWe'll probably be fine.
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+[대사] DARTOh hey Vermon! We're still doing this?
+|-
+!colspan="3"|Leaving chase
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+
+[대사] DARTDidn't even break a sweat!
+|-
+!colspan="3"|Interaction with [[Remedy]]
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+1
+[대사] DARTRemedy have you ever tried card trading?
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+2
+[대사] DARTOH, I was actually trying to learn poker
+|-
+|colspan="3"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+3
+[대사] DARTOH OH AND ALSO
+|-
+|colspan="3"|[[File:Remedy.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+4
+[대사] REMEDYWell aren't you a feisty little goober
+|-
+|colspan="3"|'''Healed by [[Remedy]]'''
+|-
+|colspan="4"|[[File:Remedy.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+1
+[대사] REMEDYMOVE, I'LL HELP YOU!
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+2
+[대사] DARTWHAT DO YOU THINK I'M DOING
+|-
+|colspan="4"|[[File:Remedy.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+1
+[대사] REMEDYTake this!
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+2
+[대사] DARTLet's roll!
+|-
+!colspan="3"|Interaction with [[Gulp]]
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+1
+[대사] DARTWhat are we supposed to be doing again?
+|-
+|colspan="4"|[[File:Gulp.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+2
+[대사] GULPSURVIVE (it's optional)
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+3
+[대사] DART...
+|-
+!colspan="3"|Boosted by [[Shine]]
+|-
+|colspan="4"|[[File:Shine.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+1
+[대사] SHINE!
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+2
+[대사] DARTOH YEAAA!
+|-
+!colspan="3"|Interaction with [[Murmur]] and [[Shine]]
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+1
+[대사] DARTSo what's the move?
+|-
+|colspan="4"|[[File:Murmur.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+2
+[대사] MURMURThere is no  'move'.
+|-
+|colspan="4"|[[File:Shine.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+3
+[대사] SHINE...
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+4
+[대사] DARTWhat's Shine saying?
+|-
+|colspan="4"|[[File:Murmur.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+5
+[대사] MURMURThat you talk to[sic] much.
+|-
+|colspan="4"|[[File:Dart.png|left|thumb|60x60px]] <!--This gap is needed for the formatting to work-->
+
+6
+[대사] DARTWhat?
+|-
+== Lore ==
+Unknown. 
+== Audio / Sound Effects ==
+TBA
+== Pros & Cons ==
+=== Pros ===
+* You move faster.  
+* You can hinder Killers who are chasing other survivors.  
+* You can escape chases. 
+=== Cons ===
+* More likely chance to get targeted. 
+* Faster stamina drain.
+* You receive ragdolled when crashing into a wall.
+== How to Use ==
+* Use this ability to stay out of chase.  
+* Use this ability to hinder Killers who are chasing other survivors besides yourself. 
+== Trivia ==
+* {{NameColor|Dart|Dart’s}} Roleswap variant is [[Rebound]].
+== Gallery ==
+<gallery>
+Dart.png|{{NameColor|Dart|Dart’s}} icon.
+</gallery>
+== Changelogs ==
+''' Release Patch Part Three'''
+* Decreased {{NameColor|Dart|Dart’s}} Damage, and Made it Scale Based on Distance.
+== Dialogue ==

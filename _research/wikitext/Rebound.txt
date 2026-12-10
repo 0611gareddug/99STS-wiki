@@ -1,0 +1,5 @@
+
+=== Rebound (from [[Survivor Tools|Dart]]) ===
+The Icon for this Ability has not been uploaded yet.
+
+The swapped survivor will charge forward upon using this ability, being unable to change directions and leaving red afterimages at their wake. They will start bouncing off walls. (with every bounce making the swapped survivor faster) If they hit the killer, both them and the killer will ragdolled away from echother, and the killer will take 150 damage. The cooldown is unknown.

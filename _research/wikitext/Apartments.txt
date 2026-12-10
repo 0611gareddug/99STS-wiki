@@ -1,0 +1,22 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+'''<span style="color:#d49d4a;">Apartments</span>''' is a [[Maps|Map]] in 99STS, and it is said to have 6 rooms, however there seem to only be 5 built.
+<tabber>
+Room 1=
+[[File:Apartments1.png|500px]]
+
+|-|
+Room 2=
+[[File:Apartments2.png|500px]]
+
+|-|
+Room 3=
+[[File:Apartments3.png|500px]]
+
+|-|
+Room 4=
+[[File:Apartments4.png|500px]]
+
+|-|
+Room 5=
+[[File:Apartments5.png|500px]]
+</tabber> <span style="color:#7a7a7a;">These pictures are not in-game pictures and therefore the lighting and etcetera are not final, credit to waffle (theawesomewaffle) for the pictures.</span>

@@ -1,0 +1,9 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+
+== Current Maps ==
+<gallery position="center" captionalign="center" navigation="true" widths="360">
+File:Lobby.png|{{NameColor|The Lobby}}|link=The Lobby
+File:Rootbound.png|[[Rootbound]]|link=Rootbound
+File:Parasite.png|[[Parasitic]]|link=Parasitic
+File:PlaceholderMap.png|[[Placeholder]]|link=Placeholder
+</gallery>

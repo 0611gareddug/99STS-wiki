@@ -1,0 +1,56 @@
+{{NameColor|Remedy}} is one of the abilities in 99STS. They cost $800 to buy.{{Tool|art_name=Remedy|Icon=[[File:Remedy.png|170px]]|caption-Icon=Heal your teammates in a single-target minigame well reaping the benefits yourself after enough HP is healed.|Class:=Support|type:=Healer|cooldown:=35|hp_difference=N/A|stamina_difference_=N/A}}
+
+== Ability Usage ==
+{{NameColor|Remedy}} has two abilities: Remedy and Inject
+
+'''Remedy''': (35 CD) This will auto-target the lowest HP survivor near you. You can run, and you get to do a minigame that has a line going back and forth, with the goal to click/tap/press the space bar when the line is on the mark. If you miss a hit, you lose 5 HP from the heal, and if you land it, you get 5 HP for the heal. You start at a 0 HP heal. Maxxed out at 25 HP. If you fail too many of them, you get no heal. The healing prompt only stays for 4 seconds, and the heal will auto-target the heal to the survivor your healing whether they are on the other side of a wall or not.
+
+'''Inject''': If you heal a total of 25 HP you unlock one charge of this ability. This is a self-heal that gives 25 HP back. This ability does not have a minigame and has no max charge limit.
+
+== LMS Variant ==
+In LMS, {{NameColor|Remedy}}'s '''Remedy''' ability becomes a self-heal ability. It keeps the minigame too, but it <u>REMOVES INJECT.</u>
+
+== Tasks ==
+Heal 50 HP using '''Remedy'''
+
+== Lore ==
+''TBA''
+
+== Pros & Cons ==
+'''Pros''':
+
+* Good healing tool
+* Can defend themself
+
+'''Cons''':
+
+* Needs skill to do the minigame and hence, is not being useful
+** {{NameColor|Remedy}} can damage themselves if they do bad enough
+* Puts you in a vulnerable position, due to not being able to sprint
+
+== How to Use ==
+
+* Generally use when the killer isn't nearby
+** You can use {{NameColor|Remedy}} when the killer is nearby, but evaluate the risk first since it could save someone or get you damaged
+* Focus on the minigame
+* Know where the killer is before you use it so you wouldn't get ambushed as easily.
+
+== Trivia ==
+{{NameColor|Remedy}}'s [[Roleswap (LMS)|Roleswap]] variant is [[Malpractice]].
+
+== Gallery ==
+[[File:Remedy.png|left|thumb|{{NameColor|Remedy}}'s icon]]
+
+
+
+
+
+
+
+
+
+== Changelogs ==
+TBA
+
+== Dialogue ==
+TBA

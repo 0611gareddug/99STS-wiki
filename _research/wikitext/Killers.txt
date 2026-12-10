@@ -1,0 +1,16 @@
+<div style="background:#521122; text-align: center; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+Killers are the main antagonists of 99STS. They are killers whose main objective is to kill all survivors before the timer reaches 0, additionally, if they are alive during Roleswap, their main objective turns to escaping the Roleswaped survivor.
+== KILLERS ==
+=== Release ===
+<gallery>
+File:Vernon, the starter killer in 99STS.png|link=Vernon|[[Vernon]]
+File:Emory.png|link=Emory|{{NameColor|Emory}}
+File:Bloomy Modified.png|link=Bloom_eye|[[Bloom Eye]]
+</gallery>
+=== Upcoming ===
+<gallery>
+File:LostKnight.png|[[Lost Knight]]
+File:Harvester.png|[[Harvester]]
+File:Dark Prophet.png|[[Dark Prophet]]
+File:Knell.png|[[Knell]]
+</gallery>

@@ -1,0 +1,95 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+99STS has a special mechanic, in which, if the timer hits 0 with only 1 Survivor left, the [[Killers|Killer]] and the Last Survivor swap roles.
+
+== Roleswap Activation ==
+Once Roleswap activates, the screen of both the [[Killers|Killer]] and Survivor will zoom in (covering the timer and abilities) as text boxes will appear on the bottom of the screen over the course of 4.5 seconds, said by [[Resolver]] (Note that both the Survivor and [[Killers|Killer]] can still move and run while these text boxes are appearing, but likely cant use moves.)
+
+The Text Boxes are as follows:[대사] RESOLVER...[대사] RESOLVERPATHETIC
+
+Once the third textbox appears, the [[Maps|map]] will become dark and red and the skybox becomes night. Many Rift's will spawn around the map in 2 waves of 2 beacons once the killer collects the beacons. The screen unzooms soon after. For both sides, a permenent "x/4 Rifts" text thingy is on the top of the screen (x being how many beacons the killer has picked up.). For the Survivor...
+
+== Survivor Changes ==
+[[File:Roleswapped Survivor.png|left|thumb|428x428px]][[File:Roleswap.png|thumb|200x200px|The Swapped survivor walking through killer doors]]Upon Roleswap actually activating, the Survivor will be chained up with red chains for a few seconds (but they soon break out) and given power through an unknown source from the circle ritual thingy, turning their body completely dark with a red outline, and a red eye on the torso/middle of the screen (seen in the second most recent [https://www.youtube.com/shorts/9oLJpcJYeYE short] as of writing this, HOWEVER, it could just be a special LMS thing.) and on the floor, there is the said circle ritual thingy (idk what the name of it is) that follows the survivor where ever they go. The Survivor gains a faster runspeed then the [[Killers|killer]] (31.5) and is now able to go through killer walls. When they break out of the chains, there is text saying "HUNT." .  The survivor is likely invincible in this state. The survivor now constantly has the killer highlighted to them. The survivor's primary objective is now to kill the [[Killers|killer]]. Killing the [[Killers|killer]] makes the survivors win. When the exit is opened by the killer, they get text saying "EXIT OPEN. CUT THEM OFF." and get a 15 second timer on the exit, likely same as the killer. They also get text on the bottom of the screen saying "EXECUTE." The survivor gets a corrupted version of the [[Survivor Tools|abilities]] they had beforehand. I will just list out the ones we somewhat know
+
+[[File:Roleswap Kill Animation.png|thumb|Image of the animation in question]]
+=== Kill ===
+[[File:Kill.png|left|141x141px]]When the swapped survivor uses this [[Survivor Tools|ability]], they will lunge forward, trying to grab the killer. They do not receive any endlag if missed/hit. This has a 1.4 second cooldown. This deals 150 damage if landed and gives the [[Killers|killer]] a speed boost, much like survivors do when the [[Killers|killer]] hits them. If the killer dies to this ability, the survivor will grab them with one hand (somehow, despite lunging with both hands???) and slam them down on the ground twice.
+
+
+[[File:Techhatred.png|thumb|155x155px|The aimming line]]
+
+=== [[Annihilate]] (from [[Slam]]) ===
+[[File:Annihilate.png|left]]Upon using this [[Survivor Tools|ability]], the swapped survivor will wield the stop sign they have and wind up for a bit, playing a sound effect and a red line is traced forward where your facing. When the windup is finished, the swapped survivor will jump forward the direction their facing, lifting the stop sign up. They can seemingly no longer change direction after jumping. Once they hit the ground, they will slam down, dealing 150 damage to the killer if hit and ragdolling them a bit. This ALSO has no endlag if missed or hit. This has a 22 second Cooldown.
+
+=== [[Demolish]] (from [[Destruct]]) ===
+[[File:Demolish (Roleswap).png|left|94x94px]]
+
+
+When using this ability, the swapped survivor will be forced to a standstill for a bit before digging their trowel into the ground, which releases large bursts of energy (?) from the ground forward where the swapped survivor was facing. The exact distance is hard to tell, and this deals 150 damage. This has a 40-second cooldown.
+
+=== Whisper (from [[Murmur]].) ===
+[[File:"Whisper" my ahh yo.png|left]]
+
+
+
+Upon using this, the swapped survivor will stand still before roaring at the killer. This sends what's pretty much a moving white hitbox that acts like a projectile to the killer. If this hits the killer, this does 150 damage, ragdolls them and makes a little crater where the killer lands. This has a 30-second cooldown.
+
+
+=== [[Rainmaker]] (from [[Rocket]].) ===
+[[File:Settle on a move name mf.png|left]][[File:JAYYOUGOTTAMOVEEEEEEEE.png|thumb|283x283px]]When using this, the swapped survivor will fire 5 shots from the rocket launcher into the air, before the rockets return back to the killer. Each does 50 damage, for a total of 250 damage.the first rocket applies [[Status_Effects#Negative_Effects|ragdoll]], has a 30-second cooldown and auto-aim.
+
+
+
+=== Refill (from [[Gulp]]) ===
+[[File:Zelofaihateyoutoo.png|left|87x87px]](This is the best image you're getting of it; blame Zelofa.)
+
+The swapped survivor will quickly drink a Bloxy Cola, giving them Speed 1 for 5 seconds or until they reuse Refill. On the first usage of Refill, the player will occasionally move left and right. On the second usage of Refill, the survivor's screen will occasionally sway left or right. On the third usage of Refill, you move left and right more often and begin to hiccup. Your will also occasionally become blinded. On the fourth usage of Refill, you will start to see black figures. On the fifth usage, it will instead give Speed 2 followed by hallucinations of the swapped killer that disappear after some time.(?) On the eighth(?) usage it will give you Speed 3. After the tenth(?) usage, it will periodically give you Ragdolled 1 for 1 second ever so often, which becomes quicker the more you use Refill. (which caps at 2 seconds?)
+
+=== Malpractice (from [[Remedy]]) ===
+[[File:Hohoho.png|left|thumb|112x112px]]
+
+The swapped survivor will wind up a bit before throwing a syringe toward where your mouse is facing. If hit, it deals 150 damage and gives the ability to recast to pull the survivor toward you. This ability has a cooldown of 18 seconds. 
+
+
+
+=== Rebound (from [[Dart]]) ===
+[[File:Calculatingtheaerodynamics.png|thumb]]The Icon for this Ability has not been uploaded yet.
+The swapped survivor will charge forward upon using this ability, being unable to change directions and leaving red afterimages at their wake. They will start bouncing off walls. (with every bounce making the swapped survivor faster) If they hit the killer, both them and the killer will ragdolled away from echother, and the killer will take 150 damage. 25s Cooldown
+
+
+
+=== Radiate (from [[Shine]]) ===
+[[File:TECHHHHHHHHHHHHHHHHHHHHHHH.png|thumb|227x227px]]
+
+The swapped survivor will chain the swapped killer to themself, much like [[Bloom eye|Bloom Eye's]] Vine Grapple. Once this is landed, the swapped killer will be slowed and take 30 damage every 1.5 seconds the swapped killer is chained. 25s Cooldowns and 1.5s Windup. This ability has a limited radius of 40 studs
+
+=== Quackageddon (from [[Quack]]) ===
+Quackageddon is an ability that summons a giant duck from the sky at the cursor that does 150 damage ragdoll and knockback with a radius of 9 studs and comes with a yellow circle warning the attack the ability has 22s of cooldown
+
+=== Immobilize (from [[Tracker]]) ===
+
+Deploy a mine at the cursor that explodes upon contact with the killer [[Status Effects#Negative Effects|stunning]] them for a few seconds, cooldown of 25s.
+
+== Killer Changes ==
+[[File:Locked Abilities.png|left|thumb|387x387px]][[File:Killer Collecting Beacons.png|thumb|The killer going to collect Rifts.]][[File:Uproot of doom.png|left|thumb|408x408px]]When Roleswap activates, the [[Killers|Killer]] gains a speed boost depending on how close they were to the survivor before it activated and the survivor is constantly highlighted to them. Every single one of their abilities are removed and they are given a different ability (Ex: For [[Bloom eye|Bloo]]<nowiki/>[[Bloom eye|m Eye]], its Uproot. For [[Vernon]], its Smokeout. Emory is also seemingly able to go into different dimensions or whatever tf hes doing) and are given an<nowiki/> ability called Parry. I wont be talking about Parry since we have no idea what it does. The [[Killers|killer']]<nowiki/>s primary objective is now to collect rift's to escape. 
+
+=== Uproot ===
+[[Bloom eye|Bloom Eye]] will (assumingly) dig into the ground and start travelling through for a decently long time before exiting out. We have no idea on the cooldown or litterally anything else from this ability.
+
+When the [[Killers|killer]] collects a Rift, a sparkle effect happens and the "x/4 Rifts" thingy goes up by 1. A sound effect will also play, with the text 'RIFT CLAIMED' being visible for a bit afterwards. Picking up a Rift also prompts dialogue from [[Resolver]] Visible by both sides. We only know three of the dialogues. They are as follows.[[File:Hopefullatively.png|center|thumb|491x491px|"How Hopeful." (1/4 Rifts)[[File:Sight.png|474x474px]][[File:Cutoff.png|center|485x485px|"Every..." (3/4 Rifts)]]"Every.." (3/4 Rifts (?) )[[File:4th dialogue.png|center|thumb|488x488px|"Go on, Then." (4/4 Rifts (?) )]]]][[File:Ihateyoutech.image.png|left|148x148px|When they actually collect one]]Once the killer collects 4 Beacons/Rifts, the final beacon/rift becomes an escape point and starts glowing yellow, where they have to escape through it in 15 seconds, which ends the round in a killer win. When the exit is opened, a 15 second timer is also placed on the top of the screen. We have no idea what the killer gets else on their screen. If the time runs out in this however, the killer will ALSO win. There are no other changes to the killer (i think)<br />
+
+
+== Timer ==
+When the screen unzooms, the Timer changes to a completely different style.[[File:Roleswap Timer.png|left]][[File:Timer words.png|thumb|Example:]]A clock appears right next to the timer, and instead of it being like "1:33" its actually 99 seconds. The timer sometimes switches to actual words, such as "HELP", "NO", "RUN, "KILL" and sometimes "???".
+
+This is it for the changes, as everything else in roleswap remains the same (i think)
+
+== Fun Facts ==
+-The way the survivor is chained up, and the circle ritual thingy bears a striking resemblance to the Doors [https://doors-game.fandom.com/wiki/Crucifix Crucifix].
+
+-In every single Roleswap short, the chains are offset from said circle ritual thingy. (could be wrong now, im too lazy to go recheck it)
+
+[[File:Evidence.mp4.png|right|535x535px]]-The swapped survivor is pretty much confirmed to be of the [[Resolver]]'s doing. Every killer would get their shi rocked and clocked if they tried to fight back.
+
+-Roleswap is also activated in the Tables Turned gamemode... obviously. How it works in other gamemodes is unknown for now.
+-Map events can still happen in Roleswap. (I heavily doubt this is anything but a map event. If its not i will give Zelofa a million dollars live time)[[File:EVIL map events.png|336x336px|center]]

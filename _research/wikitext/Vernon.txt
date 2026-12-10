@@ -1,0 +1,68 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+{{DISPLAYTITLE:'''<span style="color:#66BF58;">Vernon</span>'''}}
+{{Ok||title1=Vernon|image1=Vernon, the starter killer in 99STS.png|caption-image1=“Trust is given through affection, yet lost in seconds.”}}
+'''<span style="color:#66BF58;">Vernon</span>''' is one of the 3 current [[Killers]] in 99STS and he is said to be a Rushdown / Stealth [[Killers|Killer]].<ref>https://discord.com/channels/1290397640944648223/1455790137056301220/1474908202607968368</ref>
+== Appearance ==
+'''<span style="color:#66BF58;">Vernon</span>''' wears a mauve colored jacket sprayed around with splotches of color from excess spray paint. The hood of the jacket covers the back of his head. From his forearms to his wrists, he has them wrapped in off-white bandages. '''<span style="color:#66BF58;">Vernon</span>''' tucks his head in with a balaclava to conceal his face, whilst the upper half of his face is shadowed, with only one eye visible. '''<span style="color:#66BF58;">Vernon</span>''' dons a bandolier which has his smoke bombs lined up, the belt he wears complimenting it as an addition. The pants he wears are also sprayed with paint, the left rolled up to his ankle with the other one left down.
+
+== Abilities ==
+
+=== <span style="color:#267820;">'''Jab (M1)'''</span> ===
+22 dmg
+
+1.5s
+
+<span style="color:#66BF5B;">'''Vernon'''</span> swings forward with his knife, hitting the first surivor infront of him. Whoever he hits gets a burst of Speed to get away.
+
+=== <span style="color:#267820;">'''Smokebomb'''</span> ===
+<span style="color:#66BF5B;">'''Vernon'''</span> throws a smokebomb onto the ground, turning him invisible for 10 seconds (can be toggled). The map turns foggy for the duration of his invisibility. When he reappears he '''[[Status Effects|marks]]''' every survivor in a small radius for 30 seconds.
+
+=== <span style="color:#267820;">'''Kneecaps'''</span> ===
+<span style="color:#66BF5B;">'''Vernon'''</span> dashes forward with his knife, creating bursts that knockback [[Status Effects|ragdolls]] and damages survivors for 26HP of damage. Multiple survivors can be hit during this.
+
+=== <span style="color:#267820;">'''One-Way Ticket'''</span> ===
+<span style="color:#66BF5B;">'''Vernon'''</span> enters a rage mode where he gains a [[Status Effects|Speed I]] [[Status Effects|Adrenaline I]] and [[Status Effects|Weakness II]] for 4.5 seconds aswell as losing every abilities but Jab. Once a survivor is hit, they are [[Status Effects|marked]] for 30s and extending the effect by 1 second. Letting the effects end will result in self-inflicting [[Status Effects|Slowness II]] for 1.5s. Hitting an already marked survivor with Jab will cause this effect to end without slowness penalties.
+
+=== <span style="color:#267820;">'''Blink'''</span> ===
+<span style="color:#66BF5B;">'''Vernon'''</span> gets highlighted all of the survivors that have been [[Status Effects|marked]] to him, and once he clicks one he rapidly moves to that survivor along with a trail path following him that damages survivors for 10 HP, and an AoE at his destination for 10 HP of damage aswell. 
+
+== Lore ==
+"''Living on streets since he was a kid, '''<span style="color:#66BF58;">Vernon</span>''' grew up in rough environments and tough situations. Not trusting a single soul, he never hardly opened  up to anyone . . until he did. Putting his faith in the Adept amulet,'' '''''<span style="color:#66BF58;">Vernon's</span>''' mindset now sees the world as a place where the strong survive, and the weak perish."''
+
+- Description from the Roster in 99STS' official Discord server.<ref>https://discord.com/channels/1290397640944648223/1455790137056301220/1455790137056301220</ref>
+
+== Trivia ==
+
+* <span style="color:#66BF58;">'''Vernon‘s'''</span> amulet is the Adept Amulet.<ref>https://discord.com/channels/1290397640944648223/1455790137056301220/1474908202607968368</ref>
+* <span style="color:#66BF58;">'''Vernon'''</span> has found aggression and similar things interesting since he was a kid.
+* <span style="color:#66BF58;">'''Vernon'''</span> can do a mean backflip, he’s been practicing it during his childhood.
+* <span style="color:#66BF58;">'''Vernon'''</span> cannot cook, and instead would burn down the house he was cooking in. 
+** Because of this, he is only trusted to cook pre-frozen or microwaveable foods.
+** However, <span style="color:#66BF58;">'''Vernon'''</span> does favors in exchange for '''<span style="color:#eb4034;">Lost Knight</span>''' to cook for him.
+* Out of all the killers, <span style="color:#66BF58;">'''Vernon'''</span> is the most likely to play games. 
+** His favorite game is ''Skate'' (2007). 
+** His favorite console to play on is the XBOX 360.
+
+* <span style="color:#66BF58;">'''Vernon'''</span> does not have a favorite color, instead he enjoys incorporating all kinds of different colors in his works.
+* If the [[Killers|Killers]] fought against each other, they would all likely always end up in a tie.
+* <span style="color:#66BF58;">'''Vernon'''</span> is a smart cookie. 
+** <span style="color:#66BF58;">'''Vernon'''</span> would not go to university, though.
+* <span style="color:#66BF58;">'''Vernon'''</span> would collect knives. 
+** This is because he is merely a hoarder, he would collect anything he can get his hands on.
+* Out of everyone, <span style="color:#66BF58;">'''Vernon'''</span> is the only one who knows how to ‘ball’ the best.
+* <span style="color:#66BF58;">'''Vernon'''</span> is afraid of the dark, as well as jobs.
+* <span style="color:#66BF58;">'''Vernon'''</span> likes '''<span style="color:#eb4034;">Lost Knight</span>''' cooking. 
+** He likes the tacos and burritos he makes the most.
+* <span style="color:#66BF58;">'''Vernon'''</span> would throw hands with just about anyone.
+* If <span style="color:#66BF58;">'''Vernon'''</span> were to attend a party, he would shred the dance floor.
+* <span style="color:#66BF58;">'''Vernon'''</span> would rage and flip the table if he went against Shopkeeper in a Chess game.
+* <span style="color:#66BF58;">'''Vernon‘s'''</span> past-time hobby is spray painting.
+* If <span style="color:#66BF58;">'''Vernon'''</span> was to be described in one word, he would be described as ‘aggressive’.
+* Out of the bunch, <span style="color:#66BF58;">'''Vernon'''</span> is the loneliest [[Killers|Killer]].
+* His top three favorite music artists include Lemon Demon, in which his favorite song is The Ultimate Showdown (2006).<ref>https://discord.com/channels/1290397640944648223/1451578269324542124/1485345841517560020</ref><ref>https://discord.com/channels/1290397640944648223/1374742092508696596/1485346103707566091</ref>
+
+== Gallery ==
+[[File:Vernondesign.png|thumb|253x253px|Vernon's original concept design.|none]]
+*
+
+== References ==

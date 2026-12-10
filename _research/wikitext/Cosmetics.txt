@@ -1,0 +1,7 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+99STS has cosmetics, which is.... very cool.
+
+<gallery position="center" captionalign="center" navigation="true">
+File:Placeholder.png|[[Emotes]]
+File:Placeholder.png|Killer Skins
+</gallery>

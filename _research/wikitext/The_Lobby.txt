@@ -1,0 +1,7 @@
+{{Map|art_name=The Lobby|Icon=[[File:Lobby.png|170px]]|themes:=Ambience<ref>Called Sheltered Isolation.</ref><br> [[File:Sheltered Isolation - 99 Seconds to Survive - Official OST.mp3|200px]]}}
+
+{{NameColor|The Lobby}} is a map in 99STS to survive. It is the map where the players naturally spawn when playing the game, or after dying. 
+== Gallery ==
+<gallery>
+Lobby.png
+</gallery>

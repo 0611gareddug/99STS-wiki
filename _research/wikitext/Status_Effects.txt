@@ -1,0 +1,69 @@
+Status Effects are important to the game and the Killers you are or facing against. These might affect a player's speed, health or anything else on a player body. Most status effects are only inflicted by specific Killers or Survivors or applied in Private Servers with the Admin Panel Plus.
+
+this page is very empty and need some more information
+
+== Positive Effects ==
+Positive Effects are status effects that buffs the player in some way
+{| class="fandom-table"
+|+Effects
+!Name
+!Discription
+!Displayed?
+!Inflicted by
+|-
+|Speed
+|Give the player a Speed Boost
+|Yes
+|[[Quack]], [[Tracker]], [[Vernon|Score to Settle]], [[Vernon|One-Way Ticket]], [[Bloom Eye|Illuminate]], [[Bloom Eye|Lethality]], [[Emory|Amnesia]]
+|-
+|Invisibility
+|You cannot be seen
+|Yes
+|[[Vernon|Obscure]], [[Emory|Amnesia]]
+|-
+|
+|
+|
+|
+|}
+
+== Negative Effects ==
+Negative Effects are status effects that debuff players in some way
+{| class="fandom-table"
+|+Effects
+!Name
+!Discription
+!Displayed?
+!Inflicted by
+|-
+|Stun
+|You are temporary disabled
+|Yes
+|[[Slam]], [[Rocket]], [[Murmur]], [[Shine]], [[Tracker]]
+|-
+|Ragdoll
+|Drops down to a ragdoll unable to do anything
+|Yes
+|[[Dart]], [[Rocket]], [[Shine]], [[Vernon#Kneecaps|Kneecaps]], [[Vernon#Blink|Blink]], [[Bloom Eye#Sow|Sow]], [[Bloom Eye#Vine_Grapple|Vine Grapple]], [[Bloom Eye#Full_Blossom|Full Blossom]], [[Emory#Reverie|Reverie]]
+|-
+|Marked
+|You are marked to Vernon
+|No
+|[[Vernon#Obscure|Obscure]], [[Vernon#One-Way_Ticket|One-Way Ticket]]
+|-
+|Blight
+|Flowers cover your screen while it applies chip damage. The damage also decreases maxHP
+|Yes
+|[[Bloom Eye#Strike|Strike]], [[Bloom Eye#Sow|Sow]], [[Bloom Eye#Lethality|Lethality]], [[Bloom Eye#Full_Blossom|Full Blossom]]
+|-
+|Weakness
+|You deal less damage
+|Yes
+|[[Vernon#One-Way_Ticket|One-Way Ticket]]
+|-
+|Slowness
+|You are slower
+|Yes
+|[[Rocket]], [[Quack]], [[Gulp]], [[Murmur]], [[Shine]], [[Tracker]], [[Vernon#One-Way_Ticket|One-Way Ticket]], [[Bloom Eye#Illuminate|Illuminate]], [[Emory#Amnesia|Amnesia]]
+|}
+__FORCETOC__

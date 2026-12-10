@@ -1,0 +1,12 @@
+<div style="background:#521122; border:12px double #912141; border-radius:3em; padding:15px; margin-bottom:10px;">[[File:Logo Sized.png|center|thumb|522x522px]]<div style="text-align: center; font-size: x-medium; padding: 1em;">
+Welcome to the fanmade '''{{SITENAME}}'''! This wiki compiles a lot of information about 99STS and puts it here, varying from things like [[Killers]] to [[Cosmetics]]!
+
+== NAVIGATION ==
+<gallery position="center" captionalign="center" navigation="true">
+File:Emory.png|[[Killers]]|link=Killers
+File:Tracker.png|[[Tools]]|link=Tools
+File:Rootbound.png|[[Maps]]|link=Maps
+File:Placeholder.png|[[Cosmetics]]|link=Cosmetics 
+File:Placeholder.png|[[Soundtrack]]|link=Soundtrack
+File:Perdle.gif|[[Lore]]|link=Lore
+</gallery>

@@ -1,0 +1,4 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+Charms are perks for the survivors that are purchaseable and equipable, they have 3 different things about them being, a buff, a de-buff, and a passive.
+
+Currently it is unknown what Charms there will be.

@@ -1,0 +1,38 @@
+{{DISPLAYTITLE:{{NameColor2|Murmur}}}}
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+{{Tool|art_name=Murmur|Icon=[[File:Murmur.png|170px]]|caption-Icon=Block incoming M1s and benefit from it! Silence the killer and give yourself Adrenaline to escape the killer easily if landed. Hit it 3 times to stun the killer|Class:=Survivalist|type:=Damage Nullification|cooldown:=50 seconds|hp_difference=N/A|stamina_difference_=N/A}}
+{{NameColor|Murmur}} is one of the abilities in 99sts. They cost $(TBA) to buy.
+== Ability Usage ==
+Prepare to block an attack, slowing yourself down and preventing sprinting for the full duration of the parry stance. If the ability is landed, the damage the attacker would have dealt would be negated, additionally, they receive Silenced for 2s and will not be able to sprint for a second, their screen will also have a blur effect. You self-apply Haste and Adrenaline when this ability is landed. {{NameColor|Murmur}} has a counter above its icon, if this counter reaches three, the next successful parry will stun the killer and you will be given HP. Missing this ability will disable your sprinting for 1s. 
+== Tasks ==
+* Parry the Killer using {{NameColor|Murmur}}.
+== Lore ==
+haha evil lore with {{NameColor|Emory}} go brrr.
+== Audio / Sound Effects ==
+TBA
+== Pros & Cons ==
+=== Pros ===
+* Debuffs the Killer.
+* Blinds the Killer.
+* Can stun. 
+* Cab heal.
+* Self-applies Haste and Adrenaline.
+=== Cons ===
+* Slows you down.
+* Can’t sprint for 1s after missing.
+== How to Use ==
+* Use this ability to block attacks. 
+* Use this ability to block attacks with long windups.
+== Trivia ==
+*{{NameColor|Murmur}} would have had a special LMS with {{NameColor|Emory}}.
+* {{NameColor|Murmur|Murmur’s}} Roleswap variant is [[Whisper]].
+== Gallery ==
+<gallery>
+Murmur.png|{{NameColor|Murmur|Murmur’s}} icon.
+File:MurmurBlock.mp4|A player missing {{NameColor|Murmur|Murmur’s}} block.
+</gallery>
+
+== Changelogs ==
+TBA
+== Dialogue ==
+TBA

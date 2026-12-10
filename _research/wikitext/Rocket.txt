@@ -1,0 +1,55 @@
+
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+{{Tool|art_name=Rocket|Icon=[[File:rocket.png|170px]]|caption-Icon=Stun, launch, and obliterate the killer in the sky with an ability that changes with each charge in the explosive rocket launcher|stats_=WIP|Class:=Sentinel|type:=Stun/Movement Based|cooldown:=Rocket: 40
+Reload: 30|hp_difference=N/A|stamina_difference_=N/A}}
+{{NameColor|Rocket}} is one of the abilities in 99STS. You can get it by spending $400 in the shop.
+== Ability Usage ==
+There are two abilities in {{NameColor|Rocket}}s' kit: Rocket and Reload. Each time you reload, you get a different variant of the ability.
+
+* No charge - The ability gets locked out
+* One charge ('''Rocket''') - This is the projectile mode. You use the ability and launch the rocket out at where you aim and knock you backwards slightly, stunning the killer for 3 seconds upon a successful hit.
+* Two charges ('''Launch''') - Your character is forced to aim at the ground and, when firing, will launch you up and backwards. It can also stun the killer, but it is a small AOE around you. On landing from the launch, you will be ragdolled for 3 seconds.
+* Three charges ('''Trickshot''') - Like '''Launch''' you shoot yourself up and backwards, but when in the air you will hover for 2 seconds so you can aim an AOE blast at the ground to shoot and stun the killer for 3.5 seconds. there is no ragdoll with this one.
+
+'''Reload''' slows you down for 2 seconds, but you can still walk/run around
+
+== Tasks ==
+Shoot killer 2 times
+
+== Lore ==
+''Unknown''
+
+== Audio/Sound effects ==
+Classic rocket explosion sound when it hits a wall/the target. No wind-up SFX
+
+== Pros & Cons ==
+=== Pros ===
+
+* Ranged stun (1 charge)
+* Good movement (2+3 charge)
+* Easy to hit (3 charge and 1 charge in some ways)
+* Versatile
+* Even if you miss, you get distance (knockback from the shot)
+=== Cons ===
+
+* 2-second reload time per charge
+* Long wind-up (compared to other abilities)
+
+== How to Use ==
+
+* Keep your distance on the 1st charge
+* Use your '''Launch''' to get to places that you can walk to easily
+* Defend your team so you won't have to worry about not having a shot ('''Reload''')
+
+== Trivia ==
+{{NameColor|Rocket|Rocket’s}} Roleswap variant is [[Rainmaker]].
+
+== Gallery ==
+<gallery>
+File:Rocket.png|{{NameColor|Rocket|Rocket’s}} icon
+</gallery>
+== Changelogs ==
+TBA
+
+== Dialogue ==
+TBA (Hey MrJTD1234! Can you help with this one and do whatever magic you did with the Dart one, please? And for that matter, all the other ones? Thanks!)

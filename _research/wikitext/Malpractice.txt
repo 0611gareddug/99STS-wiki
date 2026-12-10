@@ -1,0 +1,4 @@
+{{RoleSwapAbility|AbilityName=Malpractice|AbilityIcon=Hohoho.png|class=Utility|type=Hook&Reel|damage=150|windup=0.75|caption-AbilityIcon=Malpractice Icon (better image pending)|from=[[Remedy]]|cooldown=18s}}
+
+=== Malpractice (from [[Survivor Tools|Remedy]]) ===
+The swapped survivor will wind up a bit before throwing a syringe toward where your mouse is facing. If hit, it deals 150 damage and gives the ability to recast to pull the survivor toward you. This ability has a cooldown of 18 seconds.

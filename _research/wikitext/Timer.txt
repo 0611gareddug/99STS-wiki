@@ -1,0 +1,6 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+The timer in 99STS is mostly the same as other games, however, its way shorter than usual, as pointed out in the name, '''99 Seconds To Survive.'''
+
+There doesn't seem to be a limit to how much time you can get.
+
+You gain around 10 seconds for each kill, but its undecided.

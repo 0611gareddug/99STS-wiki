@@ -1,0 +1,155 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+{{Killer|killername=Bloom Eye|killerimage=Bloomy Modified.png|caption-killerimage=“The obsession for approval.”|row1=Playstyle: Trapper / Zoner|row2=Difficulty: Hard|row3=Speed: Average}}
+'''<span style="color:#a527c2;">Bloom Eye</span>''' is one of the 3 current [[Killers]] in 99STS and she is a Zoner/Trapper [[Killers|Killer]].
+
+
+
+
+== Appearance ==
+'''<span style="color:#a527c2;">Bloom Eye’s</span>''' design consists of floral additions and nature-like elements, as is evident with the blooming, thorny, vines wrapped around her hands, arms, and legs. Similarly, '''<span style="color:#a527c2;">Bloom Eye</span>''' has a full-grown flower positioned on the palm of her right hand. She wears a dark grey blue sunhat with flowers tucked into the corners. The key part of '''<span style="color:#a527c2;">Bloom Eye’s</span>''' design is the position of her Amulet, placed on her right eye with petals akin to the flowers around her sprouting out from it. On her back, she wears a watering can that is wrapped with the same flora.
+
+== Abilities ==
+=== <span style="color:#a527c2;">Strike (M1)</span> ===
+'''1.5'''s
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' punches forward and hits the first survivor infront of her. If the survivor has <span style="color: #e74064;">Floral</span>, they are inflicted with <span style="color:#a527c2;">Blight</span>.
+
+=== Base Moveset ===
+
+=== <span style="color:#a527c2;">Beckoning (Q)</span> ===
+'''25'''s
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' places a Lantern infront of her. Survivors standing in its zone get <span style="color: #e74064;">Floral</span> and are <span style="color:#FA6554;">Highlighted</span> to her through walls. These effects wear off a second after they leave the zone. Her lanterns dim when Illuminate is on cooldown and get brighter as it comes back. 
+
+Maximum of 2 out at a time. Placing another will take down the oldest. Lanterns need space between them and can be broken with damaging abilities. She is Slowed as she is placing them but is Protected.
+
+Lantern stats:
+
+21 stud zone radius
+
+40 stud spacing 
+
+100 hp
+
+=== <span style="color:#a527c2;">Illuminate (E)</span> ===
+'''23'''s
+
+After a short windup, every lantern you have grabs the survivors inside it and pulls the to the middle.
+
+The more survivors you catch, the longer they're held and the longer your speed lasts.
+
+Hitting a held survivor lets them go.
+
+If no lantern catches anyone, your abilities are locked for 1.5s, you're <span style="color: #2d3c93;">slowed</span>, and every lantern loses 25 health.
+
+Hold: 1.5s base, +1s per extra survivor
+
+=== <span style="color:#a527c2;">Sow (R)</span> ===
+'''2.5'''s
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' plants a flower in front of her. Once it's grown, any survivor who gets too close sets it off.
+
+The explosion damages them, giving them <span style="color:#a527c2;">Blight</span> and <span style="color:#986B41;">knocks</span> them down. The farther '''<span style="color:#a527c2;">Bloom eye</span>''' is from the flower, the longer they stay down.
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' can only have a few flowers out, and flowers needs space between each other. Use <span style="color:#a527c2;">Sow</span> next to one of your flowers to pick it back up. When The Hunt Lethality ability is used, minions rise from your flowers.
+
+Flower stats:
+
+Explosion: '''15''' damage, '''6.75''' trigger, '''9''' blast
+
+Flowers: Maximum of '''3''' flowers out, '''55s''' lifetime
+
+=== <span style="color:#a527c2;">Lethality (T)</span> ===
+
+'''60'''s
+
+Fog rolls in, every survivor is <span style="color:#FA6554;">Highlighted</span> for a bit and her kit/moveset swaps to Vine Grapple and Full Blossom.
+
+Minions rise and chase down survivors, exploding when they reach them. '''<span style="color:#a527c2;">Bloom Eye</span>''' gets a significant <span style="color:#FFDE51;">Speed</span> boost,near her lanterns.
+
+Every kill during the hunt makes the cooldown shorter.
+Minions rise from the flowers closest to each survivor first. If you don't have enough. The rest rise from you.
+In LMS, fewer minions rise.
+
+Stats:
+
+Hunt: '''33s''' duration, +6 speed near lanterns
+Minions: '''3''' minions, '''10''' damage
+Per kill: '''-3s''' cooldown
+
+=== 2nd Moveset/Moveset during Lethality/The Hunt ===
+
+=== <span style="color:#a527c2;">Vine Grapple (Q)</span> ===
+
+'''<span style="color:#a527c2;">Bloom Eye</span>''' shoots out a Vine that pulls her to whatever it hits.
+
+Hit a survivor and '''<span style="color:#a527c2;">Bloom Eye</span>''' is reeled in for a dropkick that <span style="color:#986B41;">knocks</span> them down.
+Hit a wall and '''<span style="color:#a527c2;">Bloom Eye</span>''' is sent flying to it, dropkicking anyone in the way.
+
+Landing the Vine on a survivor gives it a longer cooldown. 
+
+Vine stats
+
+Vine length: '''250''' range
+
+Damage: '''25''' damage
+
+Hit cooldown: '''17s'''
+
+=== <span style="color:#a527c2;">Full Blossom (E)</span> ===
+
+After a short '''windup''', '''<span style="color:#a527c2;">Bloom Eye</span>''' fires a '''orb''' that explodes upon contact with the first thing it hits.
+
+Survivors caught in the blast take damage, get <span style="color:#a527c2;">Blight</span> and get <span style="color:#986B41;">knocked</span> down.
+
+Orb stats:
+
+Damage: '''20''' damage
+
+Blast radius: '''9'''
+
+Range: '''100'''
+
+
+=== <span style="color:#a527c2;">Vine Grapple</span> ===
+[[File:BloomEye-VineGrapple.gif|none|thumb|250x250px|A gif showcasing Vine Grapple.]]
+
+=== <span style="color:#a527c2;">Bloom Implant</span> ===
+[[File:BloomEye-BloomImplant.gif|none|thumb|A gif showcasing Bloom Implant.|250x250px]]
+=== <span style="color:#a527c2;">Butterfly Blossom</span> ===
+[[File:BloomEye-ButterflyBlossom.gif|none|thumb|A gif showcasing Butterfly Blossom.|250x250px]]
+=== <span style="color:#a527c2;">Raw Poison</span> ===
+[[File:BloomEye-RawPoison.gif|none|thumb|A gif showcasing Raw Poison.|250x250px]]
+== Lore ==
+''"'''<span style="color:#a527c2;">Bloom Eye</span>''' once sought to care for delicate flowers and lush nature as an experienced botanist. Innocent, Kind. She was dedicated to preserving nature. Yet, the outside world became too cruel for her to handle. Eventually, she gave in to the voices, and the allure of the Blossom Amulet, losing herself. She may try and act nice, but that's exactly the facade the vines want you to fall for."''
+
+- '''<span style="color:#a527c2;">Bloom Eyes'</span>''' description.
+
+It was confirmed that a girl named Leah went missing several years back; this girl is presumed to be '''<span style="color:#a527c2;">Bloom Eye</span>''' for a multitude of reasons. Appearing quite young, it's obvious she was manipulated by Resolver through some kind of traumatic experience.
+
+Leah seemingly was a prominent figure in the village of Aspenwood, her confirmed origin. Yet, the village seems to have mostly forgotten her. Only a few members can recall their time with Leah. They say she was an aspiring botanist, which seems accurate to what '''<span style="color:#a527c2;">Bloom Eye</span>''' has become.
+
+== Trivia ==
+* <span style="color:#a527c2;">'''Bloom Eye'''</span>, out of the roster, is considered to be the most mentally unstable.
+* <span style="color:#a527c2;">'''Bloom Eye'''</span> can breakdance, unfortunately she’s much too shy to do it in front of people.
+* <span style="color:#a527c2;">'''Bloom Eye'''</span> used to like coleslaw, however, she stopped enjoying it after being taken in by the Resolver.
+* <span style="color:#a527c2;">'''Bloom Eye's'''</span> biggest fear is losing her friends.
+* She hates knives, specifically daggers.
+* <span style="color:#a527c2;">'''Bloom Eye'''</span> takes a liking towards bugs, her favor leaning towards harmless ones. 
+** Her favorite ones are butterflies.
+* <span style="color:#151e73;">'''Harvester'''</span> & <span style="color:#a527c2;">'''Bloom Eye'''</span> would both hug each other and cry when watching The Titanic (1997).
+* The emotion <span style="color:#a527c2;">'''Bloom Eye'''</span> best represents is ''worthlessness'' or ''confusion''.
+* <span style="color:#a527c2;">'''Bloom Eye'''</span> can cook a good meal and simultaneously not burn the kitchen down.
+* If the [[Killers|Killers]] fought against each other, they would all likely always end up in a tie.
+* <span style="color:#a527c2;">'''Bloom Eye'''</span>, <span style="color:#eb4034;">'''Lost Knight'''</span>, and <span style="color:#151e73;">'''Harvester'''</span> barely or don’t play games at all.
+* <span style="color:#a527c2;">'''Bloom Eye'''</span> likes <span style="color:#eb4034;">'''Lost Knight's'''</span> cooking.
+** Her favorite’s the spaghetti he makes.
+* Her past-time hobby is gardening. 
+** Her passion is also gardening, or handling nature in general.
+
+== Gallery ==
+[[File:Bloomeyerender.png|thumb|215x215px|One of Bloom Eyes' many official renders and drawings.|none]]
+[[File:BloomEyeConcept.png|thumb|216x216px|Bloom eye's original concept.|none]]
+[[File:Bloomy Modified.png|thumb|200x200px|“Flowers can grow . . and flowers can die.”[[File:FirstoldBloomEyeren.png|left|Old/first Bloom Eye Render|alt=|thumb]]|none]]
+*
+[[File:BloomEyeRefSheet.png|left|thumb|Bloom Eye's Reference Sheet]]

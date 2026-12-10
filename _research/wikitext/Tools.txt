@@ -1,0 +1,18 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+<center>
+Tools are a core mechanic of 99STS. They give the user abilities that can be used to defend themselves and their teammates from the Killers. 
+
+These Tools get changed during Roleswap. During Roleswap, the Tools are now given offensive capabilities to kill the Killer.
+== Tools ==
+<gallery>
+File:Dart.png|{{NameColor|Dart}}|link=Dart
+File:Gulp.png|{{NameColor|Gulp}}|link=Gulp
+File:Quack.png|[[Quack]]|link=Quack
+File:Slam.png|[[Slam]]|link=Slam
+File:Rocket.png|[[Rocket]]|link=Rocket
+File:Destruct.png|[[Destruct]]|link=Destruct
+File:Remedy.png|[[Remedy]]|link=Remedy 
+File:Tracker.png||{{NameColor|Tracker}}|link=Tracker
+File:Shine.png|[[Shine]]|link=Shine
+File:Murmur.png|[[Murmur]]|link=Murmur
+</gallery>

@@ -1,0 +1,40 @@
+{{DISPLAYTITLE:{{NameColor2|Gulp}}}}
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+{{Tool|art_name=Gulp|Icon=[[File:Gulp.png|170px]]|caption-Icon=Gulp down a cola and bring both teammates and killers away with you|Class:=Survivalist/Support.|type:=Transport-device|cooldown:=30s|hp_difference=N/A|stamina_difference_=N/A}}
+
+{{NameColor|Gulp}} is one of the abilities in 99STS. {{NameColor|Gulp}} is one of the four abilities unlocked for free when a player joins the game for the first time.
+== Ability Usage ==
+Drink a Bloxy Cola before placing it down, causing it to float in the air and to shine yellow. When this ability is used again, you will automatically teleport the to the Bloxy Cola. This ability has a short range itself that causes other survivors / killers to be teleported with you if they are in the range of this ability when it is used. Taking damage while drinking your Bloxy Cola will immediately cancel this ability.
+== Tasks ==
+Teleport 2 time
+== Lore ==
+TBA
+== Audio/Sound effects ==
+TBA
+== Pros & Cons ==
+=== Pros ===
+
+* Allows players to teleport back to a previously selected location.
+* Can be used to escape dangerous situations or reposition quickly.
+* Teammates can teleport with {{NameColor|Gulp}} if they run into the Bloxy Cola that appears.
+
+=== Cons ===
+
+* {{NameColor|Gulp}} can still be attacked by the killer while drinking, leaving them vulnerable to attacks.
+* The killer can teleport to {{NameColor|Gulp}} if they run into the Bloxy Cola that appears after teleportation, which may place a target on {{NameColor|Gulp}}'s head unintentionally.
+
+== How to Use ==
+
+* Use it once to place a portal, then use it again and turn it on. (0.5 - 2.5 seconds depending on distance away from the portal) 
+* Can be used to teleport survivors away safely or teleport the killer away for their chase
+
+== Trivia ==
+
+* {{NameColor|Gulp|Gulp’s}} Roleswap variant is [[Roleswap (LMS)|Refill]].
+
+== Gallery ==
+TBA
+== Changelogs ==
+TBA
+== Dialouge ==
+TBA

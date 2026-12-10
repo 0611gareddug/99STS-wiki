@@ -1,0 +1,4 @@
+{{Tool|Icon=Demolish (Roleswap).png|caption-Icon=Roleswapped Destruct|stats_=150HP|Class:=Damage|type:=Ranged|cooldown:=40}}
+
+== Discription ==
+When using this ability, the swapped survivor will be forced to a standstill for a bit before digging their trowel into the ground, which releases large bursts of energy from the ground forward where the swapped survivor was facing. The exact distance is hard to tell, and this deals 150 damage. This has a 40-second cooldown.

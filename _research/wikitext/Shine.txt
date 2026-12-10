@@ -1,0 +1,91 @@
+{{NameColor|Shine}} is one of the abilities in 99STS. She costs $1200 to unlock. 
+
+{{Tool|art_name=Shine|Icon=[[File:Shine.png|170px]]|caption-Icon=A fragile support that puts others before themself. Protect teammates by blocking incoming damage, and after you ascend, become a exceptional teammate.|Class:=Support|type:=Damage Nullification|cooldown:=15 seconds|hp_difference=-30|stamina_difference_=N/A|stats_=70 HP (95 HP in LMS)}}
+
+== Ability Usage ==
+
+
+Upon activation, {{NameColor|Shine}} holds out her lantern to block all incoming damage from yourself and others in a medium-sized range for 5 seconds. This ability  can be ended early. If it ends early before blocking any damage, you will receive slowness 2 and vulnerable 1 for 4 seconds alongside the lantern shattering and being locked for around 20 seconds. If it ends after blocking any attack, you will get the damage blocked as "Ascension points." Furthermore, if you fail to end the ability after blocking damage, you get the slowness 2, vulnerable 1, and the lantern being locked. After getting 70 Ascension points, you unlock the ability '''Ascension.''' 
+
+== Ascension ==
+Ascension (unlocked form filling your Ascension Bar) Removes all of your abilities, including {{NameColor|Shine}}, in exchange for forgetting 4 new moves + 1 bonus move
+
+'''Passive''': After ascending, you have 6.5 seconds to tether to another team member (Soul). If you fail to tether to someone before that 6.5-second mark, you will start taking damage aggressively and fast. Additionally, when you are tethered to someone, they will get a circle around them showing you the max range away from them. When outside of that range, a 3-second timer will start forcing you back to your tethered teammate. When the 3 seconds are over, you will start taking the same damage as if you werent tethered. If you are tethered, you will gain more speed and not lose any stamina while sprinting.
+
+'''Soulbound''': Soulbound is the first ability, which is used to tether to a teammate. Upon activation it will make a long hitbox in front of you tethering you to the closest teammate in that area. This ability can '''NOT''' go through walls and will not work. If you are far away from the teammate, it hits you will stop for around 1 second and then teleport to that teammate. (20 CD 
+
+'''Soulrend''': Upon activation, perform a dash in the direction you are moving. If this collides with the killer, you will grab them in a headlock for 1.5 seconds and stun them. Furthermore, if you are outside of your tethered teammate's range, your timer will not go down. This ability is only unlocked if you are tethered (20 CD)
+
+{{Tool|art_name=Ascend|Icon=[[File:Shine.png|170px]]|caption-Icon=A whole new moveset...|stats_=70 HP|Class:=Support|type:=Single-Target|cooldown:=Soulbound (None)
+Soulrend (20 CD)
+Intercession (30 CD)
+Lauternfall (15 CD)|hp_difference=-30|stamina_difference_=N/A}}
+
+'''Intercession''':  Upon activation, the tethered teammate will get a shield blocking the next incoming damage. This effect lasts around 3 seconds. If the shielded teammate does not get hit, you will get a slowness of 2 for around 4 seconds. On a successful block, this move will be replaced with '''Retribution'''.  Can only be used if you are tethered. (30 CD)
+
+'''Retribution''': Upon activation, perform a fast dash. Any killer hit with this dash will be stunned for around 2 seconds. unlike Soulrend, this does not lock you in place and allows you to move freely after the dash. Can only be used if tethered.
+
+'''Lanternfall''': Upon activation, aim your lantern towards your cursor before throwing it. When the lantern lands, a portal will open to it, teleporting you to the location. Can only be used if you are tethered. (15 CD)
+
+== LMS Version (Bloom Eye vs. Shine) ==
+{{NameColor|Shine}} gets a new version of the origonal ability: Shine. In this LMS, Bloom Eye is invisible, and Shine will have an AOE that reveals the killer. If the killer is in the range for 3 seconds, you will get a sheild that blocks all damage for one hit.
+
+== Tasks ==
+Block 25 damage for teammates
+
+== Audio/Sounds ==
+TBA
+
+== Lore ==
+
+* Has something to do with Bloom Eye (LMS and all)
+
+== Pros & Cons (Shine) ==
+'''Pros''':
+
+* Great support
+* Big range
+* Lasts for 5 seconds
+
+'''Cons''':
+
+* Less HP (70 Total) 
+* Heavy punishment on miss
+* Easy to miss a react block
+
+== Pros & Cons (Ascend) ==
+'''Pros''':
+
+* AMAZING support
+* Gain a stun
+* Gain a teleport
+
+'''Cons''':
+
+* Removes old abilities
+* Single target
+* One defense ability when not tethered
+
+== How to Use ==
+
+* Keep some distance so you can try to avoid punishment if you miss
+* Try to predict/react to an attack
+* Can block an attack for yourself, but it is very punishing if you mess up
+* Always stay with crowds; that makes it harder to miss
+* Don't try to block abilities that are easily dodged (i.e. Blink)
+
+== Trivia ==
+{{NameColor|Shine}} Roleswap variant is [[Roleswap (LMS)|Radiant]].
+
+== Gallery ==
+[[File:Shine.png|left|thumb|{{NameColor|Shine}}'s icon]]
+
+
+
+
+
+== Changelogs ==
+TBA
+
+== Dialogue ==
+TBA

@@ -1,0 +1,14 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:20px;">
+Abyss is a [[Maps|Map]] in 99STS, and it is said to have (?) rooms.
+<tabber>
+Room 1=
+[[File:Abyss1.png|500px]]
+
+|-|
+Room 2=
+[[File:Abyss2.png|500px]]
+
+|-|
+Room 3=
+[[File:Abyss3.png|500px]]
+</tabber>

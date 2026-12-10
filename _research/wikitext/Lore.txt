@@ -1,0 +1,57 @@
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">
+Majority of the lore about [[99 Seconds To Survive Wiki|99 Seconds To Survive]] can be found in the [https://docs.google.com/document/d/1MUdLNOxDQpf7C5KexHLndxsd93vPcVQ4nMD3CX7BT10/edit?usp=drivesdk Lore Document], where [[Helpmate]] is the one to write everything regarding what you see here.
+
+== The Collapse ==
+The Collapse is an event that is speculated to be caused by the [[Resolver]]. What the Collapse presumably may be is unknown, as there is a lack of information to fully support any theories of what it might be.
+
+== The Resistance ==
+The Resistance is known to be the name for a group of people known as ‘Troops’. People in the Resistance are against those involved with the Index or the [[Resolver]], attempting to either put an end or protect others from their misconduct. This group has approximately over a thousand or so Troops that range from being taken in as refugees to people who strive to prevent harm from happening.
+
+Currently, the Resistance is located in a Camp and it is known to be the hub for all Troops inside the group to localize meeting points during gatherings. Due to the multipurpose nature of the camp, their resources are all provided in this camp. In exchange, the Troops are required to ensure that the camp is safe and maintained at all times.
+
+What the Resistance aims to cease are those who are connected to the [[Resolver|Resolver]], as the threat they all collectively present is extremely dangerous towards them and the civilians. Since then, they have been stocking up on their weaponry and equipment, alongside aid from [[Shopkeeper|Shopkeeper]] as their ally, who lends [[Charms|Charms]] as well as weapons for their cause.
+
+In-game, the Player is a member of the Resistance and plays as one of the Troops as they are pursued by one of the [[Killers|Threats]] who are a part of the Index. 
+
+== Troops ==
+Troops, who are briefly called by their respective rankings, are members of the Resistance. They are categorized by the ranks they climb up and are called by their numbered association. It is said that it’s an extremely challenging task to climb the ranks in the Resistance, but many Troops have proven that not only is it difficult, but very much possible to achieve.
+
+Per rank, they have their own definitive tasks that make their role as well as unique departments they’re able to work in. What those departments and tasks may be are currently unknown, the main task all Troops of the Resistance must do is to ‘resist Resolver’.
+
+In-game, Troops are each given [[Survivor Tools|Tools]] to use to fight back against [[Killers|Threats]] during chase. They are the survivors of the game, each having unique abilities to their disposal.
+
+=== Ranks ===
+
+* The starting rank for Troops are <span style="color:#9F1BF3;">'''Persecutes'''</span>.
+* As they become more aware, they become <span style="color:#AC40BD;">'''Fugitives'''</span>.
+* Once they’re an amateur, they are considered a <span style="color:#BF77CF;">'''Defiant'''</span>.
+* The mid-point is when they get their hands on the title <span style="color:#F54CD5;">'''Rebel'''</span>.
+* The second highest ranking is <span style="color:#D332A1;">'''Renegade'''</span>.
+* The highest ranking you are able to get as a Troop is <span style="color:#AE2477;">'''Harbinger'''</span>.
+
+<span style="color:#7a7a7a;">(Reference taken from the Discord’s leveling chart)</span>
+
+== Locations ==
+
+=== The Camp ===
+The Camp is a location in-universe that is currently inhabited by the Resistance. It is referred to as ‘camp’ as that is where they set base in, securing all their gear and weaponry in. It is a multi-purpose systemic structure for the Troops to use
+
+Initially, the Camp was [[Shopkeeper|Shopkeeper’s]] area for him to do his work in and for his assistant, [[Helpmate|Helpmate]], to help in, the Resistance and their Troops at the time wanted to make an exchange to occupy the place and in return, be the defense for it.
+
+Those who inhabit the camp are allies of the Resistance, or refugees in search of shelter.
+
+The Camp spans ~100,000 square studs, lining the outside borders with fences. The buildings surrounding the inside of it are where the sleeping quarters and meeting rooms are located, with [[Shopkeeper|Shopkeeper’s]] workshop anchoring everything in the middle of the Camp. Inside of the workshop, [[Shopkeeper|Shopkeeper]] sells Charms and Tools for the Troops to use, where each purchase has the money rack up to fund for the Resistance.
+
+Outside of Camp, it is considered too dangerous to go out and explore the beyond, as the majority of inhabitants rarely exit from base for their own safety. The only exception of this is when they leave for supply runs, which then specific Troops who are picked out are made to prepare and leave to collect more supplies for the Camp. 
+
+=== The Index ===
+The Index is a refuge point for those correlated to the [[Resolver|Resolver]]. Primarily, Amulet users. Amulet users are usually the Threats that the Resistance aims to save and/or eliminate, and while the Index appears to be a key point for them to do so, they are not able to access it at all.
+
+In order to access the Index, you must be an Amulet user, or get a way in through the [[Resolver|Resolver]]. The only thing separating the Index from the outside is an indestructible barrier keeping it safe. Where this Index is located at, or approximately how far it is from the Camp is unknown.
+
+The Resistance has attempted to break in or find a way into the Index, but all attempts at doing so have resulted in failure. Even with the help of their Renegades, the efforts they make are still unsuccessful and have not made one dent.
+
+=== Aspenwood ===
+Aspenwood is a quaint village located nearby a forest that has sparsely been used to benefit their resources. It spans ~25,000 square studs across the entire village, and pathways that connect to each house. Less than a thousand people are located in this area, as it is relatively small.
+
+This village is also the origin of [[Bloom eye|<span style="color:#a527c2;">Bloom Eye</span>]] who was originally known as Leah before being taken in by the Resolver. What the villagers know about the incident is uncertain, but a few have expressed a familiar sense of distaste towards the [[Resolver]].

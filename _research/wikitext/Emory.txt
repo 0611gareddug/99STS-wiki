@@ -1,0 +1,57 @@
+{{DISPLAYTITLE:{{NameColor2|Emory|Emory, The Afterthought}}}}
+<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">{{Background|Emory.png}}{{EmoryNavBox}}{{Killer|Art_name=Emory|Icon/Render=File:Emory.png|hp:=800|stamina:=110|difficulty:=★★★☆☆|speed:=★★☆☆☆|type:=Control|themes:=Chase Theme <br> N/A 
+<br> Hereafter Theme <br> N/A <br> 
+
+Last Man Standing Theme<ref>Called Bygone.</ref> <br> 
+[[File:Bygone - Emory LMS Theme (ft. TheComposerDude) 99 Seconds to Survive (OST).mp3|200px]] <br>
+Special Last Man Standing Theme<ref>Plays when {{NameColor|Emory}} goes up against Murmur.</ref><ref>Scrapped </ref> <br>
+[[File:Scrapped LMS - Emory VS Murmur 99 Seconds To Survive.mp3|200px]]|caption-Icon/Render=“ Stay. “}}
+{{NameColor|Emory}} is one of the killers in 99STS. They are a Robloxian whose main purpose is to 'remember' survivors. Because of the fact the he has trouble easily remembering survivors, he can use Unwind, Reverie, and Lullaby to remember them, additionally, {{NameColor|Emory}} can place down doors that allow him to take shortcuts, though survivors can also utilize these doors.
+
+When a survivor is fully remembered, {{NameColor|Emory}} can take them to the Hereafter when he holds Unwind. When a survivor is in the Herafter, they will need to avoid {{NameColor|Emory}}, as {{NameColor|Emory}} can one-shot them in the Hereafter. Escaping the Hereafter requires the player to either get varying amounts of keys from NPCs highlighted in yellow or outlast the timer that is showcased above when the player enters the Herafter.
+
+== Appearance ==
+Emory has an entirely black torso paired with white arms and legs. A thick black rectangular scribble, outlined in neon white, is positioned over the area where eyes would normally be, obscuring most of his supposed face (Emory's model does not possess any face). Emory's right arm is almost entirely transparent, with its edges traced in the same neon-white color. In contrast, his left arm has been replaced by the neon-white version of the 'TrussPart' (A TrussPart is a climbable building block on Roblox serving as a ladder). Additionally, his in-game model has some small black wires coiled around the edges of his torso. (: 
+
+== Abilities ==
+{{Ability|image=Placeholder.png|name=Unremembered|description=When killing a survivor, it won’t be revealed as to who killed them.}}
+<br>
+{{Ability|image=Placeholder.png|name=Memory|description=Reverie, Lullaby, and Unwind apply an effect called Memory. Memory has four phases. When a survivor reaches max Memory, {{NameColor|Emory}} can hold Unwind to bring them to the Hereafter.}}
+<br>
+{{Ability|image=Placeholder.png|name=Hello|description=Punch a survivor, dealing 20 damage.|key=M1|cd=1.5s|gif=Placeholder.png}}
+<br>
+{{Ability|image=Placeholder.png|name=Reverie|description=Hold to start a windup before preforming a quick charge. When hitting a survivor with your charge, they will be dragged along with you, they will also take 10 initial damage, additionally, they will receive an additional 20 damage if you crash into a wall with them. Hitting a survivor with this ability will give them one stack of Memory. If you stop holding the keybind for this ability, it will stop. Crashing into a wall will cancel this ability. This ability can last for 3.5s max, {{NameColor|Emory}} will receive 1.1s of endlag when the ability ends.|key=E|cd=22s|gif=Placeholder.png}}
+<br>
+{{Ability|image=Placeholder.png|name=Lullaby|description={{NameColor|Emory}} summons a music box before throwing it. When the music box hits a survivor, it will instantly explode, dealing 18 damage and creating a AoE. If the ability is missed, the music box will stay on the ground for a second before exploding, dealing 15 damage and creating a AoE that pulls survivors. Survivors hit by this ability will gain one stack of Memory. The killer can automatically detonate this ability at the cost of it having lower damage (11) and a smaller radius. This ability has a travel range of 90 studs.|key=R|cd=22s|gif=Placeholder.png}}
+<br><tabber>
+|-|Unwind (Variant One)=
+{{Ability|image=Placeholder.png|name=Unwind|description={{NameColor|Emory}} starts to float in the air. While floating, you will listen for anyone who is running, jumping, or using an ability. When a survivor is heard, they will get one stack of Memory and will get revealed for 4s. This ability has a range of 90 studs, additionally, when the ability is used, there will be a 0.65s grace period to get away from {{NameColor|Emory}}. {{NameColor|Emory}} will float in the air for 0.9s. Holding this ability brings survivors to the Hereafter.|key=Q|cd=20s|gif=Placeholder.png}}
+|-|Unwind (Variant Two)=
+{{Ability|image=Placeholder.png|name=Unwind|description={{NameColor|Emory}} brings all survivors with max Memory to the Hereafter. While in the Hereafter, survivors will either have to steal multiple keys from NPCs highlighted in yellow or outlast the timer showcased when the survivor enters the Hereafter. When a survivor steals a key, they will be highlighted for a few seconds. If a survivor starts to run in the Hereafter, they will leave footsteps behind, walking will not leave footsteps behind. There are doors and pits in the Hereafter. Walking into a pit sends you to a random location while doors can be opened and closed. {{NameColor|Emory}} will instantly kill survivors in the Hereafter, additionally, killing a survivor in the Hereafter will play a special cutscene. Multiple survivors can be sent to the Hereafter. When {{NameColor|Emory}} is in the Hereafter, survivors who weren’t taken to the Hereafter can break doors to stun {{NameColor|Emory}}, though they will have to be careful of Hollows who will damage them. Killing survivors in the Hereafter will raise the timer.|key=Q(hold)|cd=20s|gif=Placeholder.png}}
+|-|Echo (Variant Three)=
+{{Ability|image=Placeholder.png|name=Echo|description={{NameColor|Emory}} performs an echo, highlighting all survivors in the Hereafter.|key=Q|cd=20s|gif=Placeholder.png}}
+</tabber>
+<br>{{Ability|image=Placeholder.png|name=Amnesia|description={{NameColor|Emory}} places a door in front of himself. When there are three doors placed, survivors and {{NameColor|Emory}} can enter them. Survivors in the void will be slowed and will get automatically kicked out of the void realm if they stay in there for 10s, though, for {{NameColor|Emory}}, he can stay there for 20s and will not get slowed. Whenever {{NameColor|Emory}} is in the void, they will be given Speed. Leaving the void as {{NameColor|Emory}} will give yourself Invisible and Speed for a short moment. If you have all doors placed, you can enter them using this abilities keybind. Doors can be picked up by standing next to them. All doors placed will have a number above them. When a survivor is in the Hereafter, these doors can be destroyed to stun {{NameColor|Emory}}, if there are no doors though or not enough doors, then there will be fake ones spawned. You can place three doors max.|key=T|cd=2s|gif=Placeholder.png}}
+
+== Lore ==
+Unknown.
+
+== Audio/ Sound Effects ==
+
+* TBA
+
+== Tips ==
+
+* TBA.
+
+== Trivia ==
+
+* Afterthought means something that is added later.
+* The hereafter, as in the hereafter, not hereafter, means something similar to the afterlife.
+
+== Gallery ==
+
+== Changelogs ==
+Reverie {{NameColor|Nerf}} = 2 memory stacks > 1
+
+== References / Notes ==

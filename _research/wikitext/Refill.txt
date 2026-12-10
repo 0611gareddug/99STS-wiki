@@ -1,0 +1,5 @@
+
+=== Refill (from [[Survivor Tools|Gulp]]) ===
+(This is the best image you're getting of it; blame Zelofa.)
+
+The swapped survivor will quickly drink a Bloxy Cola, giving them Speed 1 for 5 seconds or until they reuse Refill. On the first usage of Refill, the player will occasionally move left and right. On the second usage of Refill, the survivor's screen will occasionally sway left or right. On the third usage of Refill, you move left and right more often and begin to hiccup. Your will also occasionally become blinded. On the fourth usage of Refill, you will start to see black figures. On the fifth usage, it will instead give Speed 2 followed by hallucinations of the swapped killer that disappear after some time.(?) On the eighth(?) usage it will give you Speed 3. After the tenth(?) usage, it will periodically give you Ragdolled 1 for 1 second ever so often, which becomes quicker the more you use Refill. (which caps at 2 seconds?)

@@ -1,0 +1,65 @@
+{{DISPLAYTITLE:{{NameColor2|Tracker}}}}<div style="background:#521122; border:12px double #912141; border-radius:1em; padding:15px; margin-bottom:10px;">{{Tool|art_name=Tracker|Icon=[[File:Tracker.png|170px]]|Class:=Support / Survivalist|type:=Trapper|cooldown:=0.5s|hp_difference=N/A|stamina_difference_=N/A}}
+
+{{NameColor|Tracker}} is one of the many abilities in 99STS. They cost 1200 points.
+== Ability Usage ==
+- '''Switch''': Change the mode of your traps. 
+
+- '''Tag''': 
+
+—- '''Cooldown: 25s'''
+
+Throw a quick punch, dealing damage and giving Killers slowness whilst also 'tagging' them. Killers who are tagged will set off {{NameColor|Tracker|Tracker’s}} traps. You gain damage reduction when you use this ability. This slows you when used. The tag lasts for 35s, and will have its duration reduced with each and every {{NameColor|Tracker}} that is currently alive.
+
+- '''Mine:''' 
+
+—- '''Cooldown: 30s '''
+
+Put a mine on the floor that gives tagged Killers slowness for 2.5s when they step on it, additionally, it will highlight them and give a static like effect on their screen. If you use Tether to pull a Killer into your mine, they will be stunned and will be highlighted for longer.
+
+- '''Tether:'''
+
+—- '''Cooldown: 30s'''
+
+Place a trap on the wall that will pull Killers it can see. The tether has a range of 30 studs. If a tethered Killer walks into Mine, they will be stunned and highlighted for longer.
+
+- '''Rewind'''
+
+—- '''Cooldown: TBA'''
+
+Tag a Killer and save your previous position when you tagged them. When you use this ability again, you will head back to your previous location that was saved. This ability will last for a few seconds before the saved spot is lost. This ability is only usable during LMS.
+
+Universally, your tag will glow red, additionally, placing your traps slows you down, and getting hit while placing your traps will make you drop your trap and set the ability on cooldown. Your traps can be destroyed in one hit. During LMS, you have even more damage resistance when using Tag, the slowness on Tag will also be removed, additionally, you place your traps faster and receive less slowness when placing them. You also get access to your Rewind ability.
+== Tasks ==
+* Bug the Killer using {{NameColor|Tracker}}. 
+== Lore ==
+{{NameColor|Tracker}} has lore with Vernon; they can also rewind time. Not much is known about them, though.
+== Audio / Sound Effects ==
+TBA
+== Pros & Cons ==
+=== Pros ===
+* Can stun the Killer. 
+* Can debuff the Killer. 
+* Can reveal the Killer.
+=== Cons ===
+* Tag has reduced duration if there are multiple {{NameColor|Tracker|Trackers}}. 
+* You get slowed when placing your traps. 
+* Your traps can be destroyed. 
+* Taking damage while placing your traps will instantly cancel the ability.
+== How to Use ==
+* Support your teammates from afar. 
+* Place your Mine in a chokespot. 
+* Place your Tether close to your Mine to stun the killer. 
+== Trivia ==
+* {{NameColor|Tracker}} has a LMS with Vernon. 
+* {{NameColor|Tracker}} can rewind time.
+* {{NameColor|Tracker}} is the only survivor that has a toggle ablility that changes the other ability in its' kit.
+== Gallery ==
+<gallery>
+File:Tracker.png|{{NameColor|Tracker|Tracker’s}} icon.
+File:TrackerTag.mp4|A player using Tag.
+</gallery>
+
+== Changelogs ==
+TBA
+== Dialogue == 
+TBA
