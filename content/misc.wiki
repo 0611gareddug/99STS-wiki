@@ -126,7 +126,7 @@
 @색 #F5B8D2
 @순서 4
 @출처 Maps
-@요약 맵: 5개 | 미완성 포함
+@요약 맵: 6개 | 미완성 포함
 
 == 로비 (The Lobby) ==
 처음 접속하거나 죽은 뒤에 오는 대기 장소다.
@@ -153,6 +153,10 @@
 {{미디어 Abyss2.webp | 방 2}}
 {{미디어 Abyss3.webp | 방 3}}
 
+== Placeholder ==
+팬덤 위키의 맵 목록에 'Placeholder'라는 이름으로 올라온 맵이다. 이름 그대로 임시 이름으로 보이며, 자세한 정보는 아직 없다.
+{{미디어 PlaceholderMap.webp | Placeholder}}
+
 <<<page roleswap>>>
 @제목 롤스왑
 @분류 게임 정보
@@ -168,6 +172,7 @@
 {{미디어 Roleswapped_Survivor.webp | 롤스왑된 생존자}}
 {{미디어 Roleswap.webp | 킬러 문을 통과하는 롤스왑 생존자}}
 {{미디어 Roleswap_Kill_Animation.webp | 처치 애니메이션}}
+{{미디어 Roleswapped.webp | 사슬에 묶인 생존자와 Resolver의 "Pathetic."}}
 {{미디어 Killer_Collecting_Beacons.webp | 비컨을 모으는 킬러}}
 {{미디어 Roleswap_Timer.webp | 롤스왑 타이머}}
 {{미디어 Kill.webp | Kill 스킬 아이콘}}
@@ -178,6 +183,10 @@
 * 약 4.5초 동안 화면 아래에 [[lore|Resolver]]의 대사가 뜬다. 마지막 대사는 {{{#킬러 "PATHETIC"}}}이다.
 * 세 번째 대사가 뜰 때 맵이 어둡고 붉게 바뀌고 하늘이 밤이 된다.
 * 이 동안에도 양쪽 모두 움직일 수는 있지만 스킬은 못 쓰는 것으로 보인다.
+{{미디어 The__s_of_doom.webp | Resolver 대사 "..."}}
+{{미디어 Resolver_TextBox_2.webp | Resolver 대사 "Truly.."}}
+{{미디어 Resolver_Dialogue.webp | Resolver 대사 "...Pathetic."}}
+{{미디어 Resolver_TextBox_3.webp | Resolver 대사 "PATHETIC"}}
 
 == 생존자 쪽 ==
 * 붉은 사슬에 잠시 묶였다가 풀려나며[* 사슬에 묶이는 연출과 의식 문양이 로블록스 게임 DOORS의 아이템 Crucifix와 닮았다는 말이 많다.], 몸이 검게 변하고 붉은 테두리와 붉은 눈이 생긴다. 발밑에는 의식 문양이 따라다닌다.[* 생존자가 이렇게 강해지는 것은 [[lore|Resolver]]의 짓으로 보인다.]
@@ -199,10 +208,16 @@
 * 목표는 맵에 생기는 '''리프트(Rift) 4개'''를 모아 탈출하는 것이다. 리프트는 2개씩 두 번에 나뉘어 생긴다.
 * 리프트를 주울 때마다 "RIFT CLAIMED"가 뜨고 Resolver가 한마디씩 한다.
 ** 1개: "How Hopeful."
+** 2개: "I see you."
 ** 3개: "Every..."
 ** 4개: "Go on, Then."
 * 4개를 모으면 마지막 리프트가 노랗게 빛나는 출구가 된다. {{{#강조 15초}}} 안에 통과하면 킬러가 이긴다.[* 15초가 다 지나도 킬러가 이기는 것으로 알려져 있다.]
 * 출구가 열리면 생존자에게 "EXIT OPEN. CUT THEM OFF.", "EXECUTE."라는 글자가 뜬다.
+{{미디어 Ihateyoutech_image.webp | 리프트를 주웠을 때 뜨는 RIFT CLAIMED}}
+{{미디어 Hopefullatively.webp | 1개: "How hopeful."}}
+{{미디어 Sight.webp | 2개: "I see you."}}
+{{미디어 Cutoff.webp | 3개: "Every..."}}
+{{미디어 4th_dialogue.webp | 4개: "Go on, then."}}
 
 == 도구별 변형 ==
 || 도구 || 롤스왑 변형 ||
@@ -221,6 +236,7 @@
 == 기타 ==
 * '''Tables Turned''' 모드에서도 롤스왑이 일어난다.
 * 롤스왑 중에도 맵 이벤트는 그대로 일어난다.
+{{미디어 EVIL_map_events.webp | 롤스왑 중에 일어난 맵 이벤트}}
 
 <<<page lore>>>
 @제목 세계관
@@ -277,6 +293,7 @@ Resolver와 관련된 자들, 주로 아뮬렛 사용자의 피난처다. 아뮬
 }}}
 {{미디어 Resolver.webp | Resolver}}
 {{미디어 ResolverRender.webp | Resolver 렌더}}
+{{미디어 Resolver_Appearance.webp | Resolver의 모습 (팬덤 위키)}}
 {{미디어 Resolver_Text_Box.webp | Resolver 대사창}}
 
 === Shopkeeper (쇼프키퍼) ===

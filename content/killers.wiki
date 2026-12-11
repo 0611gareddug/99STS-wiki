@@ -19,6 +19,7 @@ Smokebomb으로 숨어서 접근 → 다시 나타날 때 주변에 {{{#피해 �
 물감이 튄 연보라색 후드 재킷을 입고 있다. 팔뚝부터 손목까지 흰 붕대를 감았고, 발라클라바로 얼굴을 가려 한쪽 눈만 보인다. 연막탄을 꽂은 탄띠를 메고 있으며, 바지에도 스프레이 물감이 묻어 있다.
 {{미디어 Vernon.webp | 버논}}
 {{미디어 Vernondesign.webp | 버논의 초기 콘셉트 디자인}}
+{{미디어 Vernon_Starter.webp | 버논 일러스트 (팬덤 위키)}}
 {{미디어 Stuff.webp | 버논과 스킨으로 보이는 미리보기}}
 
 == 스킬 ==
@@ -79,6 +80,7 @@ Smokebomb으로 숨어서 접근 → 다시 나타날 때 주변에 {{{#피해 �
 == 기타 ==
 * [[tracker|트래커]]와의 특별한 LMS와 롤스왑 테마곡이 있다.
 * 롤스왑에서는 스킬이 모두 사라지고 '''Smokeout'''이라는 전용 스킬을 받는다.
+{{미디어 EVIL_smokeout.webp | 롤스왑 스킬 Smokeout 아이콘}}
 
 == 테마곡 ==
 {{미디어 ost-vernon-chase.mp3 | TRICKSHOT (추격 테마)}}
@@ -288,6 +290,7 @@ Smokebomb으로 숨어서 접근 → 다시 나타날 때 주변에 {{{#피해 �
 * 지금의 Full Blossom 자리에는 예전에 Bloom Implant, Butterfly Blossom, Raw Poison 같은 스킬이 있었다. 위 GIF가 그 흔적이다.
 * [[shine|샤인]]과 전용 LMS가 있다. 이 LMS에서는 블룸 아이가 투명해진다.
 * 롤스왑에서는 땅속으로 파고들어 이동하는 '''Uproot''' 스킬을 받는다.
+{{미디어 Uproot_of_doom.webp | Uproot로 땅속을 파고드는 블룸 아이}}
 
 <<<page upcoming-killers>>>
 @제목 출시 예정 킬러
@@ -343,6 +346,7 @@ Smokebomb으로 숨어서 접근 → 다시 나타날 때 주변에 {{{#피해 �
 * 외형: 화상 흉터 같은 피부에, 땋은 검은 머리를 했다. 발목까지 오는 탁한 푸른 로브 위에 피 묻은 스카프를 둘렀고, 거꾸로 된 십자가 목걸이를 걸었다. 머리 뒤에 금빛 후광이 있고, 마름모꼴 Oathbound 아뮬렛이 박힌 지팡이를 들고 있다.
 {{미디어 DarkProphet.webp | 다크 프로펫}}
 {{미디어 ProphetDesign.webp | 다크 프로펫 초기 콘셉트}}
+{{미디어 Dark_Prophet.webp | 다크 프로펫 일러스트}}
 
 == Knell (넬) ==
 * 이름과 이미지만 공개되었다. 정보가 생기면 채워 주세요.
