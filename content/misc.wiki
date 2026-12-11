@@ -49,23 +49,19 @@
 * 생존자(설정상 '부대원')는 킬러(설정상 '위협')에게서 타이머가 0이 될 때까지 살아남아야 한다.
 * 킬러는 타이머가 끝나기 전에 생존자를 모두 처치해야 한다.
 * 생존자는 각자 고른 [[tips|도구]] 하나로 킬러에 맞선다.
+{{미디어 Locked_Abilities.webp | 스킬이 잠긴 모습}}
 
 == 타이머 ==
 * 이름 그대로 기본 시간이 '''99초'''로, 다른 게임보다 훨씬 짧다.
 * 킬러가 생존자를 처치할 때마다 약 '''10초'''가 늘어난다.[* 정확한 값은 아직 정해지지 않았다고 한다.]
 * 늘어나는 시간에 상한은 없는 것으로 보인다.
+{{미디어 Timer_words.webp | 타이머}}
 
 == 롤스왑 ==
 타이머가 0이 됐을 때 생존자가 한 명만 남아 있으면, 그 생존자와 킬러의 역할이 뒤바뀐다. 자세한 내용은 [[roleswap|롤스왑]] 문서를 보자.
 
 == 상태이상 ==
 스턴, 래그돌, 둔화 같은 효과는 [[status-effects|상태이상]] 문서에 정리되어 있다.
-
-== 미디어 ==
-{{{접기 미디어 보기
-{{미디어 Timer_words.webp | 타이머}}
-{{미디어 Locked_Abilities.webp | 스킬이 잠긴 모습}}
-}}}
 
 <<<page status-effects>>>
 @제목 상태이상
@@ -104,37 +100,27 @@
 == 로비 (The Lobby) ==
 처음 접속하거나 죽은 뒤에 오는 대기 장소다.
 {{미디어 ost-lobby.mp3 | Sheltered Isolation (로비 배경음)}}
-{{{접기 사진 보기
 {{미디어 Lobby.webp | 로비}}
-}}}
 
 == Rootbound ==
-{{{접기 사진 보기
 {{미디어 Rootbound.webp | Rootbound}}
-}}}
 
 == Parasitic ==
-{{{접기 사진 보기
 {{미디어 Parasite.webp | Parasitic}}
-}}}
 
 == Apartments ==
 방이 6개라고 하지만 지금은 5개만 만들어져 있다.[* 아래 사진은 인게임 화면이 아니어서 조명 등이 최종본과 다를 수 있다. 사진: waffle(theawesomewaffle)]
-{{{접기 사진 보기
 {{미디어 Apartments1.webp | 방 1}}
 {{미디어 Apartments2.webp | 방 2}}
 {{미디어 Apartments3.webp | 방 3}}
 {{미디어 Apartments4.webp | 방 4}}
 {{미디어 Apartments5.webp | 방 5}}
-}}}
 
 == Abyss ==
 방 개수는 아직 알려지지 않았다.
-{{{접기 사진 보기
 {{미디어 Abyss1.webp | 방 1}}
 {{미디어 Abyss2.webp | 방 2}}
 {{미디어 Abyss3.webp | 방 3}}
-}}}
 
 <<<page roleswap>>>
 @제목 롤스왑
@@ -148,6 +134,13 @@
 타이머가 0이 됐을 때 생존자가 한 명만 남아 있으면, 그 생존자와 킬러의 역할이 뒤바뀌는 특수 규칙이다. 롤스왑된 생존자는 원래 도구가 변형된 공격 스킬로 킬러를 사냥한다.
 
 '''이 문서는 추후 작성할 예정입니다.'''
+{{미디어 Roleswapped_Survivor.webp | 롤스왑된 생존자}}
+{{미디어 Roleswap.webp | 킬러 문을 통과하는 롤스왑 생존자}}
+{{미디어 Roleswap_Kill_Animation.webp | 처치 애니메이션}}
+{{미디어 Killer_Collecting_Beacons.webp | 비컨을 모으는 킬러}}
+{{미디어 Roleswap_Timer.webp | 롤스왑 타이머}}
+{{미디어 Kill.webp | Kill 스킬 아이콘}}
+{{미디어 ost-vernon-tracker-roleswap.mp3 | NEUTRALIZE THE THREAT (버논 vs 트래커 롤스왑)}}
 
 == 도구별 변형 ==
 || 도구 || 롤스왑 변형 ||
@@ -160,17 +153,6 @@
 || [[dart|Dart]] || Rebound ||
 || [[destruct|Destruct]] || Demolish ||
 || [[gulp|Gulp]] || Refill ||
-
-== 미디어 ==
-{{{접기 미디어 보기
-{{미디어 Roleswapped_Survivor.webp | 롤스왑된 생존자}}
-{{미디어 Roleswap.webp | 킬러 문을 통과하는 롤스왑 생존자}}
-{{미디어 Roleswap_Kill_Animation.webp | 처치 애니메이션}}
-{{미디어 Killer_Collecting_Beacons.webp | 비컨을 모으는 킬러}}
-{{미디어 Roleswap_Timer.webp | 롤스왑 타이머}}
-{{미디어 Kill.webp | Kill 스킬 아이콘}}
-{{미디어 ost-vernon-tracker-roleswap.mp3 | NEUTRALIZE THE THREAT (버논 vs 트래커 롤스왑)}}
-}}}
 
 <<<page lore>>>
 @제목 세계관
@@ -225,6 +207,9 @@ Resolver와 관련된 자들, 주로 아뮬렛 사용자의 피난처다. 아뮬
 * 그림을 잘 그려서 '최고의 화가'로 꼽힌다.
 * 진짜 이름과 출신은 아무도 모른다. 리볼버를 좋아하지도 않는다.
 }}}
+{{미디어 Resolver.webp | Resolver}}
+{{미디어 ResolverRender.webp | Resolver 렌더}}
+{{미디어 Resolver_Text_Box.webp | Resolver 대사창}}
 
 === Shopkeeper (쇼프키퍼) ===
 부적(Charm)을 파는 NPC다. 진짜 이름은 Twilight지만 그 이름으로 불리는 것을 싫어한다. 캠프 한가운데 작업장에서 부적을 만들고, 수입 일부를 저항군에 댄다. 목걸이는 Resolver에게 받은 아뮬렛으로 보인다.
@@ -233,17 +218,10 @@ Resolver와 관련된 자들, 주로 아뮬렛 사용자의 피난처다. 아뮬
 * 체스를 매우 잘 둔다.
 * 저항군을 돕는 데에는 다른 이유가 있다고 한다.
 }}}
+{{미디어 Twilight.webp | Shopkeeper (Twilight)}}
 
 === Helpmate (헬프메이트) ===
 Shopkeeper의 조수로, 게임에 나오는지는 확인되지 않았다. 회색 냄비를 머리에 쓰고 검은 장갑을 꼈다고 한다. 보고 겪은 일을 노트에 기록하는 버릇이 있다. 예전에 Resolver에게 끌려갈 뻔했다가 Shopkeeper에게 거둬졌다.
-
-== 미디어 ==
-{{{접기 미디어 보기
-{{미디어 Resolver.webp | Resolver}}
-{{미디어 ResolverRender.webp | Resolver 렌더}}
-{{미디어 Resolver_Text_Box.webp | Resolver 대사창}}
-{{미디어 Twilight.webp | Shopkeeper (Twilight)}}
-}}}
 
 <<<page soundtrack>>>
 @제목 사운드트랙
@@ -281,6 +259,8 @@ Shopkeeper의 조수로, 게임에 나오는지는 확인되지 않았다. 회�
 * '''QT''': FNF 모드 'QT: Rewired'에서 따온 춤.
 * '''Lord X''': Outcome Memories를 참고한 이모트. 자세한 정보는 없다.
 * 2인 이모트도 나올 예정이다.
+{{미디어 Emote-Action.gif | Action 이모트}}
+{{미디어 Emote-MissMe.gif | Miss Me 이모트}}
 
 == 부적 (Charms) ==
 생존자가 사서 장착하는 특성이다. 각 부적은 이로운 효과, 해로운 효과, 패시브 효과를 하나씩 가진다. 어떤 부적이 나올지는 아직 알려지지 않았다. [[lore|Shopkeeper]]에게서 산다.
@@ -289,12 +269,6 @@ Shopkeeper의 조수로, 게임에 나오는지는 확인되지 않았다. 회�
 * 상점에 백룸 테마의 'noclip' 스킨이 있다고 한다.
 * 배지로 'drowned' 스킨을 얻을 수 있다고 한다.
 * 정보가 부족하다. 알고 있다면 채워 주세요.
-
-== 미디어 ==
-{{{접기 미디어 보기
-{{미디어 Emote-Action.gif | Action 이모트}}
-{{미디어 Emote-MissMe.gif | Miss Me 이모트}}
-}}}
 
 <<<page help>>>
 @제목 편집 도움말

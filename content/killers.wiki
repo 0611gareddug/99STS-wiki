@@ -15,6 +15,9 @@
 
 == 외형 ==
 물감이 튄 연보라색 후드 재킷을 입고 있다. 팔뚝부터 손목까지 흰 붕대를 감았고, 발라클라바로 얼굴을 가려 한쪽 눈만 보인다. 연막탄을 꽂은 탄띠를 메고 있으며, 바지에도 스프레이 물감이 묻어 있다.
+{{미디어 Vernon.webp | 버논}}
+{{미디어 Vernondesign.webp | 버논의 초기 콘셉트 디자인}}
+{{미디어 Stuff.webp | 버논과 스킨으로 보이는 미리보기}}
 
 == 스킬 ==
 === Jab (M1) ===
@@ -69,13 +72,6 @@
 {{미디어 ost-vernon-lms.mp3 | SUPERSWAG (LMS 테마)}}
 {{미디어 ost-vernon-tracker-lms.mp3 | Echolocator (버논 vs 트래커 LMS)}}
 
-== 미디어 ==
-{{{접기 미디어 보기
-{{미디어 Vernon.webp | 버논}}
-{{미디어 Vernondesign.webp | 버논의 초기 콘셉트 디자인}}
-{{미디어 Stuff.webp | 버논과 스킨으로 보이는 미리보기}}
-}}}
-
 <<<page emory>>>
 @제목 Emory
 @부제 에모리
@@ -93,6 +89,7 @@
 
 == 외형 ==
 몸통은 완전히 검고 팔다리는 하얗다. 눈이 있을 자리에 흰 네온 테두리를 두른 굵은 검은 낙서가 있어 얼굴 대부분을 가린다(모델에 얼굴이 없다). 오른팔은 거의 투명하고 가장자리만 네온으로 빛나며, 왼팔은 네온 흰색 트러스(로블록스의 사다리 블록)로 되어 있다.
+{{미디어 Emory.webp | 에모리}}
 
 == 패시브 ==
 * '''Unremembered''': 생존자를 처치해도 누가 처치했는지 공개되지 않는다.
@@ -120,6 +117,7 @@
 * 공중에 떠올라 달리거나, 점프하거나, 스킬을 쓰는 생존자의 소리를 듣는다. 들킨 생존자는 기억 1단계가 쌓이고 4초 동안 위치가 드러난다.
 * 범위는 90스터드다. 사용 직후 0.65초 동안 도망칠 여유가 있고, 0.9초 동안 떠 있는다.
 * '''길게 누르면''' 기억이 가득 찬 생존자를 모두 저승으로 데려간다.
+{{미디어 Unwind.mp3 | Unwind 효과음}}
 
 === Echo (Q, 저승 안) ===
 * 저승에 있는 생존자를 모두 강조해서 보여 준다.
@@ -157,12 +155,6 @@
 {{미디어 ost-emory-lms.mp3 | Bygone (LMS 테마)}}
 {{미디어 ost-emory-murmur-lms.mp3 | 에모리 vs 머머 LMS (미사용곡)}}
 
-== 미디어 ==
-{{{접기 미디어 보기
-{{미디어 Emory.webp | 에모리}}
-{{미디어 Unwind.mp3 | Unwind 효과음}}
-}}}
-
 <<<page bloom-eye>>>
 @제목 Bloom Eye
 @부제 블룸 아이
@@ -177,9 +169,14 @@
 > "인정받고 싶은 집착."
 
 랜턴과 꽃 덫으로 구역을 장악하는 트래퍼·조너형 킬러다. 생존자를 랜턴 구역에 가두고, 꽃을 터뜨려 넘어뜨린다.
+{{미디어 Bloomy_Modified.webp | "꽃은 자랄 수 있고… 꽃은 질 수도 있다."}}
 
 == 외형 ==
 가시 돋친 꽃덩굴이 손, 팔, 다리를 감고 있고, 오른손바닥에는 활짝 핀 꽃이 있다. 꽃을 꽂은 짙은 회청색 챙모자를 썼고, 오른쪽 눈에는 꽃잎이 돋아난 아뮬렛이 박혀 있다. 등에는 덩굴이 감긴 물뿌리개를 메고 있다.
+{{미디어 Bloomeyerender.webp | 공식 렌더}}
+{{미디어 BloomEyeConcept.webp | 초기 콘셉트}}
+{{미디어 FirstoldBloomEyeren.webp | 첫 렌더 (구버전)}}
+{{미디어 BloomEyeRefSheet.webp | 레퍼런스 시트}}
 
 == 상태이상 ==
 * '''Floral''': 랜턴 구역에 있는 생존자에게 걸린다.
@@ -222,10 +219,14 @@
 * 덩굴을 쏴서 맞은 곳으로 날아간다. 사거리 250
 * 생존자에게 맞으면 끌려가며 드롭킥으로 넘어뜨린다(25 피해). 이 경우 쿨타임이 17초로 길어진다.
 * 벽에 맞으면 벽으로 날아가며 길에 있는 생존자를 드롭킥한다.
+{{미디어 BloomEye-VineGrapple.gif | Vine Grapple}}
 
 === Full Blossom (E, 사냥 중) ===
 * 짧은 선딜 후 구체를 쏜다. 처음 닿은 곳에서 터진다.
 * 폭발에 휘말린 생존자는 피해(20), Blight를 받고 넘어진다. 폭발 범위 9, 사거리 100
+{{미디어 BloomEye-BloomImplant.gif | Bloom Implant (이전 버전 스킬)}}
+{{미디어 BloomEye-ButterflyBlossom.gif | Butterfly Blossom (이전 버전 스킬)}}
+{{미디어 BloomEye-RawPoison.gif | Raw Poison (이전 버전 스킬)}}
 
 == 설정 ==
 > "블룸 아이는 한때 노련한 식물학자로서 연약한 꽃과 무성한 자연을 돌보려 했다. 순수하고 다정했던 그녀는 자연을 지키는 데 헌신했다. 그러나 바깥세상은 그녀가 견디기엔 너무 잔혹했다. 결국 그녀는 목소리들과 Blossom 아뮬렛의 유혹에 굴복해 자신을 잃었다. 그녀는 친절한 척하지만, 그것이 바로 덩굴이 노리는 겉모습이다."
@@ -243,19 +244,6 @@
 * 하베스터와 함께 타이타닉(1997)을 보면 서로 껴안고 운다.
 * 요리를 잘하고 부엌도 안 태운다. 로스트 나이트의 스파게티를 좋아한다.
 * 취미이자 열정은 정원 가꾸기다.
-}}}
-
-== 미디어 ==
-{{{접기 미디어 보기
-{{미디어 Bloomy_Modified.webp | "꽃은 자랄 수 있고… 꽃은 질 수도 있다."}}
-{{미디어 BloomEye-VineGrapple.gif | Vine Grapple}}
-{{미디어 BloomEye-BloomImplant.gif | Bloom Implant}}
-{{미디어 BloomEye-ButterflyBlossom.gif | Butterfly Blossom}}
-{{미디어 BloomEye-RawPoison.gif | Raw Poison}}
-{{미디어 Bloomeyerender.webp | 공식 렌더}}
-{{미디어 BloomEyeConcept.webp | 초기 콘셉트}}
-{{미디어 FirstoldBloomEyeren.webp | 첫 렌더 (구버전)}}
-{{미디어 BloomEyeRefSheet.webp | 레퍼런스 시트}}
 }}}
 
 <<<page upcoming-killers>>>
@@ -284,6 +272,8 @@
 * 취미는 검 갈기. 아침은 거르고 점심과 저녁에 드래곤 육포를 먹는다.
 * 다크 프로펫과 관련이 있다고 한다.
 }}}
+{{미디어 LostKnight.webp | 로스트 나이트}}
+{{미디어 Lost_knight.webp | 로스트 나이트 전체 디자인}}
 
 == Harvester (하베스터) ==
 > "불 꺼."
@@ -299,23 +289,17 @@
 * 쇼프키퍼와 체스를 두면 막상막하다.
 * 한때 딸이 있었다.
 }}}
+{{미디어 Harvester.webp | 하베스터}}
+{{미디어 Harvesterdesign.webp | 하베스터 초기 콘셉트}}
 
 == Dark Prophet (다크 프로펫) ==
 > "빛이 있는 곳에 그림자도 있다."
 
 * 가장 최근에 공개된 킬러다. 스킬은 공개되지 않았다.
 * 외형: 화상 흉터 같은 피부에, 땋은 검은 머리를 했다. 발목까지 오는 탁한 푸른 로브 위에 피 묻은 스카프를 둘렀고, 거꾸로 된 십자가 목걸이를 걸었다. 머리 뒤에 금빛 후광이 있고, 마름모꼴 Oathbound 아뮬렛이 박힌 지팡이를 들고 있다.
+{{미디어 DarkProphet.webp | 다크 프로펫}}
+{{미디어 ProphetDesign.webp | 다크 프로펫 초기 콘셉트}}
 
 == Knell (넬) ==
 * 이름과 이미지만 공개되었다. 정보가 생기면 채워 주세요.
-
-== 미디어 ==
-{{{접기 미디어 보기
-{{미디어 LostKnight.webp | 로스트 나이트}}
-{{미디어 Lost_knight.webp | 로스트 나이트 전체 디자인}}
-{{미디어 Harvester.webp | 하베스터}}
-{{미디어 Harvesterdesign.webp | 하베스터 초기 콘셉트}}
-{{미디어 DarkProphet.webp | 다크 프로펫}}
-{{미디어 ProphetDesign.webp | 다크 프로펫 초기 콘셉트}}
 {{미디어 Knell.webp | 넬}}
-}}}
